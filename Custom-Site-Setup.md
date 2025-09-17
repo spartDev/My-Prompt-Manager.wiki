@@ -143,6 +143,7 @@ Once you've selected an element, choose how the prompt button relates to it:
 #### Offset Fine-Tuning
 
 Adjust the exact positioning with pixel-perfect control:
+
 <img width="334" height="81" alt="Offset Configuration" src="https://github.com/user-attachments/assets/03d7cc5d-1298-4903-b78c-e81bcfc03a33" />
 
 *Screenshot: Offset adjustment controls*
