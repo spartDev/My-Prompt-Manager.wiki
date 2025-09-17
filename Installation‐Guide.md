@@ -74,7 +74,8 @@ When you first install the extension:
 2. You'll see a welcome screen with the empty prompt library
 3. The extension will show **Side Panel mode** by default (Chrome 114+)
 
-![First Launch Screen](../docs/screenshots/first-launch.png)
+<img alt="First Launch Screen" src="https://github.com/user-attachments/assets/8b7a58f8-3b95-4f18-9625-5a415e9f52c9" />
+
 *Screenshot: Extension popup on first launch*
 
 ### Choose Your Interface Mode
@@ -119,7 +120,8 @@ My Prompt Manager requests the following permissions:
   - `https://www.perplexity.ai/*` - For Perplexity integration
   - Custom sites you add manually
 
-![Permissions Screen](../docs/screenshots/permissions-screen.png)
+<img width="475" height="226" alt="Permissions Screen" src="https://github.com/user-attachments/assets/8f0d713a-20bb-4292-b962-d5bde710f025" />
+
 *Screenshot: Chrome permissions management*
 
 ## Verify Installation is Working
@@ -147,7 +149,8 @@ My Prompt Manager requests the following permissions:
 2. Find "My Prompt Manager" in the list
 3. Click the pin icon to keep it visible
 
-![Pin Extension](../docs/screenshots/pin-extension.png)
+![Pin Extension](https://github.com/user-attachments/assets/fd5fdaa8-ca91-4425-9399-fc2a705cf4e4)
+
 *Screenshot: Pinning extension to toolbar*
 
 ### Permission Issues
