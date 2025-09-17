@@ -51,7 +51,7 @@ The fastest way to add a site:
 
 The element picker is an interactive tool that helps you select exactly where the prompt button should appear on your target website.
 
-<img width="1348" height="932" alt="Element Picker Interface" src="https://github.com/user-attachments/assets/4de02cec-e7cf-4322-b4a2-6ce558f4eb46" />
+<img alt="Element Picker Interface" src="https://github.com/user-attachments/assets/4de02cec-e7cf-4322-b4a2-6ce558f4eb46" />
 
 *Screenshot: Element picker in action with visual feedback*
 
