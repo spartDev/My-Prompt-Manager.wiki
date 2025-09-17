@@ -12,7 +12,6 @@ New to My Prompt Manager? Start here!
 
 1. **[Installation Guide](Installation-Guide)** - Get the extension up and running
 2. **[First Steps](Getting-Started)** - Create your first prompts and use them
-3. **[Basic Tutorial](Basic-Tutorial.md)** - 5-minute walkthrough of core features
 
 ---
 
