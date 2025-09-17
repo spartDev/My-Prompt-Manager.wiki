@@ -207,3 +207,7 @@ Before making major changes:
 2. **Document Current State**: Screenshot working configurations
 3. **Test Thoroughly**: Verify changes work as expected
 4. **Rollback Plan**: Keep previous configurations for quick restoration
+
+---
+
+**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
