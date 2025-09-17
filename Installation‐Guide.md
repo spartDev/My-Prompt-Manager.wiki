@@ -14,7 +14,7 @@ This guide will help you install My Prompt Manager on your Chrome browser. The e
 2. Visit the [Chrome Web Store listing](https://chromewebstore.google.com/detail/my-prompt-manager/pkolfmhpehacbkphmhnbbfmfoehaikan?hl=en) for My Prompt Manager
 3. Click **"Add to Chrome"** button
 
-<img width="100%" height="857" alt="Chrome Web Store Page" src="https://github.com/user-attachments/assets/496ffcf9-4b35-4815-a54b-30504fff6793" />
+<img alt="Chrome Web Store Page" src="https://github.com/user-attachments/assets/496ffcf9-4b35-4815-a54b-30504fff6793" />
 
 *Screenshot: Extension page on Chrome Web Store*
 
