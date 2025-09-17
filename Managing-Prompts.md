@@ -2,16 +2,14 @@
 
 Master the art of creating, organizing, and maintaining your personal prompt library with My Prompt Manager's comprehensive prompt management system.
 
-![Prompt Management Overview](../docs/screenshots/prompt-management-overview.png)
-*Complete prompt management workflow from creation to deletion*
-
 ## Creating Prompts
 
 ### The Add Prompt Form
 
 Access the prompt creation form by clicking the **"+ Add Prompt"** button from the main library view.
 
-![Add Prompt Form Interface](../docs/screenshots/add-prompt-form-detailed.png)
+![Add Prompt Form Interface](https://github.com/user-attachments/assets/7aa23435-38e5-4013-a595-366ca27bb9da)
+
 *Screenshot: Complete add prompt form with all fields visible*
 
 #### Required Fields
@@ -38,10 +36,11 @@ Access the prompt creation form by clicking the **"+ Add Prompt"** button from t
 
 ### Form Validation and Feedback
 
-#### Real-Time Validation
-The form provides instant feedback as you type:
+#### Form Validation
+The form provides feedback:
 
-![Form Validation Examples](../docs/screenshots/form-validation-examples.png)
+<img width="391" height="571" alt="Screenshot 2025-09-17 at 22 10 27" src="https://github.com/user-attachments/assets/cdf1bbbc-4b69-4604-9890-5d4e43b73370" />
+
 *Screenshot: Form showing validation states for different fields*
 
 - **Character Counters**: Show remaining characters for title and content
@@ -63,13 +62,11 @@ When you leave the title field empty:
 3. Removes excessive whitespace and line breaks
 4. Shows preview in the form before saving
 
-![Auto Title Generation](../docs/screenshots/auto-title-generation.png)
-*Screenshot: Auto-generated title preview*
-
 #### Duplicate Detection
 The extension helps prevent duplicate prompts:
 
-![Duplicate Warning Dialog](../docs/screenshots/duplicate-warning-dialog.png)
+<img width="400" height="800" alt="Duplicate Warning Dialog]" src="https://github.com/user-attachments/assets/e963c561-62dc-4b58-bba9-2fe10b3ec1ee" />
+
 *Screenshot: Warning dialog when similar prompt is detected*
 
 - Uses Levenshtein distance algorithm to find similar content
@@ -85,8 +82,7 @@ Edit any prompt by:
 - Selecting "Edit" from prompt context menus
 - Using keyboard navigation with Tab and Enter
 
-![Edit Prompt Interface](../docs/screenshots/edit-prompt-interface.png)
-*Screenshot: Edit form with all fields populated*
+![Edit Prompt Interface](https://github.com/user-attachments/assets/e34b8fea-6ec0-4295-bafe-d5eb99c8b0df)
 
 ### Edit Form Features
 
@@ -96,14 +92,14 @@ The edit form tracks modifications:
 - **Visual indicators** show which fields have been modified
 - **Unsaved changes warning** when attempting to close with changes
 
-![Change Detection Interface](../docs/screenshots/edit-change-detection.png)
+<img width="390" height="142" alt="Change Detection Interface" src="https://github.com/user-attachments/assets/bd3ea62f-93ae-404f-b498-178192e41842" />
+
 *Screenshot: Edit form showing modified fields highlighted*
 
 #### Metadata Display
 The edit form shows additional information:
 - **Created**: Original creation timestamp
 - **Last Modified**: Most recent modification time
-- **Character Usage**: Current length vs. maximum allowed
 
 #### Save Behavior
 - Changes are saved only when explicitly clicking "Save"
@@ -153,7 +149,8 @@ Create categories that match your workflow:
 
 #### Effective Search Techniques
 
-![Search Strategies](../docs/screenshots/search-strategies.png)
+<img width="391" height="653" alt="Search Strategies" src="https://github.com/user-attachments/assets/5c938334-d900-48c9-9dc9-8f575b316354" />
+
 *Screenshot: Different search approaches and results*
 
 **Keyword Search**:
@@ -184,7 +181,8 @@ Create categories that match your workflow:
 #### Confirmation Dialog
 Every prompt deletion requires confirmation:
 
-![Delete Confirmation Dialog](../docs/screenshots/delete-confirmation.png)
+<img width="400" height="800" alt="Delete Confirmation Dialog" src="https://github.com/user-attachments/assets/6cfb7dbc-e422-42ec-9dad-7f50d67ef068" />
+
 *Screenshot: Confirmation dialog with prompt preview*
 
 - Shows prompt title and content preview
@@ -227,7 +225,8 @@ Currently, prompts must be deleted individually for safety:
 - **Regular cleanup**: Remove outdated or unused prompts
 - **Export backups**: Maintain external copies of important prompts
 
-![Storage Usage Display](../docs/screenshots/storage-usage-indicator.png)
+<img width="352" height="95" alt="Storage Usage Display" src="https://github.com/user-attachments/assets/b1285966-d7ea-4db6-8c1e-a5703f35c622" />
+
 *Screenshot: Storage usage indicator and management options*
 
 #### Large Libraries
