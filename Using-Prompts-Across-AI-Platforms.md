@@ -2,9 +2,6 @@
 
 Learn how to effectively use your prompt library across different AI platforms, understand platform-specific features, and master the prompt insertion workflow.
 
-![Platform Integration Overview](../docs/screenshots/platform-integration-overview.png)
-*My Prompt Manager seamlessly integrates with popular AI platforms*
-
 ## How Platform Integration Works
 
 ### Automatic Detection
@@ -18,7 +15,8 @@ My Prompt Manager automatically recognizes supported AI platforms and adds nativ
 ### Universal Prompt Selector
 All platforms use the same consistent prompt selector interface:
 
-![Prompt Selector Interface](../docs/screenshots/prompt-selector-interface.png)
+<img width="421" height="380" alt="Prompt Selector Interface" src="https://github.com/user-attachments/assets/80257352-9a7c-47a9-a96c-028215ea4a67" />
+
 *Screenshot: Universal prompt selector modal*
 
 ## Claude.ai Integration
@@ -26,7 +24,8 @@ All platforms use the same consistent prompt selector interface:
 ### Finding the My Prompts Button
 On Claude.ai, the "My Prompts" button appears in the message toolbar:
 
-![Claude Integration Location](../docs/screenshots/claude-integration.png)
+<img width="670" height="62" alt="Claude Integration Location" src="https://github.com/user-attachments/assets/3452f4e1-9446-4553-bed2-74ccafb5a84e" />
+
 *Screenshot: My Prompts button location on Claude.ai*
 
 - **Location**: Next to the Research button in the bottom toolbar
@@ -43,35 +42,21 @@ On Claude.ai, the "My Prompts" button appears in the message toolbar:
 5. **The prompt is inserted** into Claude's message input
 6. **Customize if needed** and send the message
 
-![Claude Prompt Insertion Demo](../docs/screenshots/claude-insertion-demo.gif)
+![Claude Prompt Insertion Demo](https://github.com/user-attachments/assets/23a90479-cda1-4640-870f-19fdea711e9a)
+
 *GIF: Complete workflow of inserting a prompt in Claude*
-
-### Claude-Specific Features
-
-#### ProseMirror Editor Support
-Claude uses a sophisticated rich-text editor:
-- **Smart Insertion**: Respects cursor position and selection
-- **Format Preservation**: Maintains line breaks and spacing
-- **Undo Support**: Insertion can be undone with Ctrl+Z
-- **Multi-line Handling**: Properly handles complex prompts
-
-#### Advanced Integration
-- **Focus Management**: Automatically focuses the editor after insertion
-- **Placeholder Clearing**: Removes placeholder text when inserting
-- **Event Triggering**: Ensures Claude detects the new content
-- **Retry Logic**: Handles dynamic loading with automatic retries
 
 ## ChatGPT Integration
 
 ### Finding the Prompt Button
 On ChatGPT, the extension appears as a small icon in the input area:
 
-![ChatGPT Integration Location](../docs/screenshots/chatgpt-integration.png)
+<img width="195" height="90" alt="ChatGPT Integration Location" src="https://github.com/user-attachments/assets/241e6a0c-56ad-4bbc-9613-cff8bfcc7ee6" />
+
 *Screenshot: Extension icon location in ChatGPT*
 
 - **Location**: In the input toolbar area
 - **Appearance**: Small icon button matching ChatGPT's style
-- **Size**: 18px icon for compact integration
 
 ### Using Prompts in ChatGPT
 
@@ -83,28 +68,17 @@ On ChatGPT, the extension appears as a small icon in the input area:
 5. **The prompt appears** in the ChatGPT input field
 6. **Edit if necessary** and submit
 
-![ChatGPT Prompt Insertion Demo](../docs/screenshots/chatgpt-insertion-demo.gif)
+![ChatGPT Prompt Insertion Demo](https://github.com/user-attachments/assets/81472add-29d9-414e-84da-d4428a9e6de3)
+
 *GIF: Inserting prompts into ChatGPT*
-
-### ChatGPT-Specific Features
-
-#### React Framework Integration
-ChatGPT's interface uses React, requiring special handling:
-- **Native Event System**: Triggers React's synthetic events properly
-- **State Synchronization**: Ensures UI updates correctly
-- **Component Compatibility**: Works with ChatGPT's component lifecycle
-
-#### Textarea Optimization
-- **Direct Value Setting**: Uses native HTMLTextAreaElement properties
-- **Event Dispatching**: Triggers both input and change events
-- **Character Counting**: Updates ChatGPT's character counter correctly
 
 ## Perplexity.ai Integration
 
 ### Finding the My Prompts Button
 On Perplexity, the button appears in the ask toolbar:
 
-![Perplexity Integration Location](../docs/screenshots/perplexity-integration.png)
+<img width="627" height="62" alt="Perplexity Integration Location]" src="https://github.com/user-attachments/assets/220846b5-3e9f-432e-bd2d-25bf4fc07cd5" />
+
 *Screenshot: My Prompts button on Perplexity.ai*
 
 - **Location**: In the grid layout near the ask input
@@ -121,58 +95,10 @@ On Perplexity, the button appears in the ask toolbar:
 5. **The prompt fills** the contenteditable ask input
 6. **Submit your enhanced question** to Perplexity
 
-![Perplexity Prompt Insertion Demo](../docs/screenshots/perplexity-insertion-demo.gif)
+![Perplexity Prompt Insertion Demo](https://github.com/user-attachments/assets/f0c610b5-7dbf-4f0d-b4da-ec39c3463ff1)
+
 *GIF: Using prompts to enhance Perplexity queries*
 
-### Perplexity-Specific Features
-
-#### ContentEditable Handling
-Perplexity uses contenteditable elements instead of standard textareas:
-- **Selection Management**: Carefully handles text selection and cursor position
-- **DOM Manipulation**: Uses text nodes for safe content insertion
-- **Event Coordination**: Triggers comprehensive event sequence
-- **Timing Sensitive**: Includes delays to accommodate initialization
-
-#### Multi-Strategy Insertion
-- **Primary Method**: execCommand with selection replacement
-- **Fallback 1**: Direct DOM text node insertion
-- **Fallback 2**: Value property assignment
-- **Event Coverage**: Comprehensive event triggering (input, change, keyup, compositionend)
-
-## Universal Prompt Selector
-
-### Modal Interface Design
-
-![Prompt Selector Breakdown](../docs/screenshots/prompt-selector-breakdown.png)
-*Screenshot: Prompt selector interface with labeled components*
-
-#### Key Components
-1. **Header**: Extension branding and close button
-2. **Search Bar**: Real-time filtering with auto-focus
-3. **Prompt List**: Scrollable list of available prompts
-4. **Quick Actions**: Copy and close options
-5. **Footer**: Keyboard shortcut hints
-
-#### Search and Navigation
-- **Auto-focus**: Search input automatically focused when opened
-- **Real-time Filter**: Results update as you type
-- **Keyboard Navigation**:
-  - ↑/↓ Arrow keys: Navigate prompt list
-  - Enter: Select highlighted prompt
-  - Escape: Close modal
-  - Tab: Navigate interface elements
-
-### Responsive Design
-
-#### Size Adaptation
-- **Desktop**: 400px width, up to 500px height
-- **Mobile**: Scales down for smaller screens (≤480px)
-- **Content Overflow**: Scrollable prompt list for large libraries
-
-#### Theme Integration
-- **Automatic Detection**: Matches host platform's theme (light/dark)
-- **Consistent Styling**: Maintains visual harmony with platform
-- **Color Scheme**: Adapts text and background colors appropriately
 
 ## Keyboard Navigation
 
@@ -186,9 +112,6 @@ These shortcuts work across all platforms:
 | **Enter** | Select highlighted prompt |
 | **Tab** | Navigate modal elements |
 | **Typing** | Auto-focus search and filter |
-
-![Keyboard Navigation Demo](../docs/screenshots/keyboard-navigation-demo.gif)
-*GIF: Navigating the prompt selector with keyboard only*
 
 ### Accessibility Features
 - **Screen Reader Support**: Full ARIA labeling and semantic HTML
@@ -220,9 +143,6 @@ These shortcuts work across all platforms:
    - Wait a few seconds and refresh the page
    - Check browser console for error messages
 
-![Troubleshooting Checklist](../docs/screenshots/troubleshooting-checklist.png)
-*Screenshot: Extension settings showing site enablement options*
-
 #### Prompt Insertion Not Working
 
 **Symptoms**: Modal opens but clicking prompts doesn't insert text
@@ -242,38 +162,6 @@ These shortcuts work across all platforms:
    - Try simplifying the prompt content
    - Remove any HTML or markdown formatting
 
-#### Performance Issues
-
-**Symptoms**: Slow prompt selector loading or laggy interface
-**Solutions**:
-
-1. **Large Prompt Libraries**
-   - Use search to filter results quickly
-   - Consider organizing prompts into more specific categories
-   - Export and remove unused prompts
-
-2. **Browser Memory**
-   - Close unused tabs to free memory
-   - Restart Chrome if extension becomes unresponsive
-   - Check for other extensions causing conflicts
-
-### Platform-Specific Troubleshooting
-
-#### Claude.ai Issues
-- **Editor Not Responding**: Wait for page to fully load before using prompts
-- **Text Appears Twice**: Refresh page and try again
-- **Format Issues**: Claude's rich editor may modify formatting
-
-#### ChatGPT Issues
-- **Input Not Updating**: Ensure you're in a chat conversation, not settings
-- **Modal Position**: May appear off-screen on very small windows
-- **React Conflicts**: Other browser extensions might interfere
-
-#### Perplexity Issues
-- **Timing Problems**: Wait longer after page load before inserting prompts
-- **ContentEditable Conflicts**: Ensure ask input is focused before insertion
-- **Layout Changes**: Perplexity updates may affect button positioning
-
 ## Best Practices for Cross-Platform Use
 
 ### Prompt Design for Multiple Platforms
@@ -284,25 +172,9 @@ Design prompts that work well across all platforms:
 - **Platform-Agnostic Language**: Avoid platform-specific references
 - **Flexible Format**: Structure that adapts to different interfaces
 
-#### Platform-Specific Optimization
-Some prompts work better on specific platforms:
-- **Claude**: Benefits from detailed context and nuanced instructions
-- **ChatGPT**: Responds well to structured, step-by-step prompts
-- **Perplexity**: Works best with research-oriented, query-style prompts
-
 ### Workflow Optimization
-
-#### Efficient Usage Patterns
-1. **Quick Access**: Keep frequently used prompts in easy-to-find categories
-2. **Platform Switching**: Use consistent prompt names across different AI tools
-3. **Context Adaptation**: Modify prompts based on platform strengths
-4. **Keyboard Efficiency**: Learn keyboard shortcuts for faster selection
 
 #### Library Organization
 - **Platform Categories**: Create categories for platform-specific prompts
 - **Use Case Categories**: Organize by task type rather than platform
 - **Hybrid Approach**: Combine both organizational methods
-
----
-
-**Next Steps**: Explore [Platform-Specific Guides](Platform-Guides.md) for detailed instructions for each AI platform, or learn about [Custom Site Setup](Custom-Site-Setup.md) to add support for additional websites.
