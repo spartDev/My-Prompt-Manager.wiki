@@ -61,7 +61,8 @@ npm run build
 3. Click **"Load unpacked"**
 4. Select the `dist` folder from the project directory
 
-![Developer Mode Loading](../docs/screenshots/developer-mode-load.png)
+<img alt="Developer Mode Loading" src="https://github.com/user-attachments/assets/2022c615-ac60-44bf-bfd8-004473c12fa0" />
+
 *Screenshot: Loading unpacked extension in developer mode*
 
 ## Initial Setup
@@ -86,7 +87,9 @@ You can use the extension in two ways:
 - Better for frequent prompt management
 - Access via: Extension icon → Settings → Interface Mode
 
-![Side Panel Mode](../docs/screenshots/screenshots-sidepanel-02-activation-setup-sidepanel-mode-selected.png)
+
+<img width="401" height="442" alt="Side Panel Mode" src="https://github.com/user-attachments/assets/52f25b70-3a7d-47a7-8e74-b1b863817dc1" />
+
 *Screenshot: Extension in side panel mode*
 
 #### Popup Mode
@@ -95,7 +98,8 @@ You can use the extension in two ways:
 - Better for quick prompt access
 - Automatically enabled for older Chrome versions
 
-![Popup Mode](../docs/screenshots/popup-mode.png)
+<img width="401" height="444" alt="Popup Mode" src="https://github.com/user-attachments/assets/58badaf2-dcab-4a37-9af2-e3123cc3b1ab" />
+
 *Screenshot: Extension in popup mode*
 
 ## Permissions Explained
