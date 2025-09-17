@@ -202,13 +202,10 @@ Instead of scrolling through many prompts:
 
 Now that you've got the basics:
 
-1. **[Managing Prompts](Managing-Prompts.md)** - Learn advanced prompt management
-2. **[Category Management](Category-Management.md)** - Master the category system
-3. **[Using Prompts](Using-Prompts.md)** - Explore platform-specific features
-4. **[Extension Settings](Extension-Settings.md)** - Customize the extension to your needs
+1. **[Managing Prompts](Managing-Prompts)** - Learn advanced prompt management
+2. **[Using Prompts Across AI Platforms](Using-Prompts-Across-AI-Platforms)** - Explore platform-specific features
+3. **[Extension Settings](Extension-Settings)** - Customize the extension to your needs
 
-### Pro Tips to Explore
-- **Duplicate Detection**: The extension warns you about similar prompts
-- **Export/Import**: Back up your prompts or share them
-- **Debug Mode**: Enable detailed logging if you encounter issues
-- **Custom Sites**: Add support for any website with text inputs
+---
+
+**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
