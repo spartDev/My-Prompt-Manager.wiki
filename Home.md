@@ -13,6 +13,11 @@ New to My Prompt Manager? Start here!
 1. **[Installation Guide](Installation-Guide)** - Get the extension up and running
 2. **[First Steps](Getting-Started)** - Create your first prompts and use them
 
+## 📚 Complete User Guide
+
+### Essential Features
+- **[Managing Prompts](Managing-Prompts)** - Create, edit, organize, and delete prompts
+
 ---
 
 ## Need More Help?
