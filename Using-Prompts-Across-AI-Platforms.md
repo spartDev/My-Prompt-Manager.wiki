@@ -178,3 +178,7 @@ Design prompts that work well across all platforms:
 - **Platform Categories**: Create categories for platform-specific prompts
 - **Use Case Categories**: Organize by task type rather than platform
 - **Hybrid Approach**: Combine both organizational methods
+
+---
+
+**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
