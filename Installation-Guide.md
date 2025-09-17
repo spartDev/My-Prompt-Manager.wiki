@@ -196,9 +196,8 @@ My Prompt Manager requests the following permissions:
 
 Now that you have My Prompt Manager installed:
 
-1. **[Get Started](Getting-Started.md)** - Create your first prompts
-2. **[Basic Tutorial](Basic-Tutorial.md)** - Learn the essential features
-3. **[Extension Settings](Extension-Settings.md)** - Customize the extension
+1. **[Get Started](Getting-Started)** - Create your first prompts
+2. **[Extension Settings](Extension-Settings)** - Customize the extension
 
 ---
 
