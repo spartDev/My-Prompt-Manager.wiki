@@ -196,7 +196,7 @@ Instead of scrolling through many prompts:
 ### Data Safety
 - **Local storage**: All data stays on your device
 - **No cloud sync**: Privacy-focused, no external servers
-- **Backup capability**: Export your prompts anytime (see [Data Management](Data-Management.md))
+- **Backup capability**: Export your prompts anytime
 
 ## What's Next?
 
