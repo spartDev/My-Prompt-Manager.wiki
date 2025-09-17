@@ -181,16 +181,16 @@ Adjust the exact positioning with pixel-perfect control:
 ### Choosing Target Elements
 
 #### Good Element Selection
-✅ **Stable Elements**: Choose elements that don't change between page loads
-✅ **Parent Containers**: Select container elements rather than dynamic content
-✅ **Semantic Elements**: Use elements with clear purpose and structure
-✅ **Accessible Elements**: Choose elements that work with screen readers
+* ✅ **Stable Elements**: Choose elements that don't change between page loads
+* ✅ **Parent Containers**: Select container elements rather than dynamic content
+* ✅ **Semantic Elements**: Use elements with clear purpose and structure
+* ✅ **Accessible Elements**: Choose elements that work with screen readers
 
 #### Elements to Avoid
-❌ **Dynamically Generated**: Elements created by JavaScript after page load
-❌ **Temporary Elements**: Pop-ups, modals, or temporarily visible content
-❌ **Deeply Nested**: Elements buried deep in complex DOM structures
-❌ **Frequently Updated**: Elements that change content or attributes often
+* ❌ **Dynamically Generated**: Elements created by JavaScript after page load
+* ❌ **Temporary Elements**: Pop-ups, modals, or temporarily visible content
+* ❌ **Deeply Nested**: Elements buried deep in complex DOM structures
+* ❌ **Frequently Updated**: Elements that change content or attributes often
 
 ### Maintenance and Updates
 
