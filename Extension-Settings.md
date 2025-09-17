@@ -9,7 +9,8 @@ Customize My Prompt Manager to fit your workflow with comprehensive settings for
 2. **Settings button** is always visible in the header
 3. **Keyboard shortcut**: Tab to settings icon and press Enter
 
-![Settings Access Points](../docs/screenshots/settings-access-points.png)
+<img width="387" height="85" alt="Settings Access Points" src="https://github.com/user-attachments/assets/b18da9b2-e127-49bb-bb97-d6c1470a3c70" />
+
 *Screenshot: Settings icon location in main interface*
 
 ### Settings Navigation
@@ -25,7 +26,8 @@ The settings interface is organized into logical sections:
 
 Choose how you want to interact with the extension:
 
-![Interface Mode Selector](../docs/screenshots/interface-mode-selector.png)
+<img width="378" height="466" alt="Interface Mode Selector" src="https://github.com/user-attachments/assets/b6280344-94bb-4540-aab8-2a35aa3d8d9d" />
+
 *Screenshot: Interface mode selection with visual previews*
 
 #### Side Panel Mode (Recommended)
@@ -48,7 +50,9 @@ Choose how you want to interact with the extension:
 ### Theme Management
 
 #### Available Themes
-![Theme Selection Options](../docs/screenshots/theme-selection.png)
+
+<img width="388" height="262" alt="Theme Selection Options" src="https://github.com/user-attachments/assets/aa10cb71-8203-4498-a743-88a6b01e9c79" />
+
 *Screenshot: Theme options with visual previews*
 
 **System (Recommended)**:
@@ -67,7 +71,6 @@ Choose how you want to interact with the extension:
 - Modern, sleek appearance
 
 #### Theme Synchronization
-- **Platform Matching**: Extension automatically detects and matches the theme of AI platforms
 - **Instant Updates**: Theme changes apply immediately without restart
 - **Consistent Experience**: Maintains visual harmony across all interfaces
 
@@ -79,7 +82,10 @@ Choose how you want to interact with the extension:
 - **Comfortable Spacing**: Designed for easy scanning and interaction
 
 #### Color Scheme Details
-![Theme Color Comparison](../docs/screenshots/theme-color-comparison.png)
+
+<img width="396" height="268" alt="Screenshot 2025-09-17 at 23 21 17" src="https://github.com/user-attachments/assets/4767a162-348d-45a8-891c-6e73e9445cbf" />
+<img width="388" height="262" alt="Screenshot 2025-09-17 at 23 18 48" src="https://github.com/user-attachments/assets/fbb78804-a2ee-4aed-afba-dae1350209fa" />
+
 *Screenshot: Side-by-side comparison of light and dark themes*
 
 **Light Theme Colors**:
@@ -98,7 +104,8 @@ Choose how you want to interact with the extension:
 
 Control which AI platforms show the prompt library integration:
 
-![Platform Integration Toggles](../docs/screenshots/platform-integration-toggles.png)
+<img width="389" height="427" alt="Platform Integration Toggles" src="https://github.com/user-attachments/assets/be529592-1844-4916-b8ec-c35ebdcc5792" />
+
 *Screenshot: Default platform toggle switches*
 
 #### Supported Platforms
@@ -107,19 +114,16 @@ Control which AI platforms show the prompt library integration:
 - **Domain**: `claude.ai`
 - **Integration**: Native button in message toolbar
 - **Status**: Toggle to enable/disable
-- **Performance Priority**: 100 (highest)
 
 **ChatGPT**:
 - **Domain**: `chatgpt.com`
 - **Integration**: Icon in input area toolbar
 - **Status**: Toggle to enable/disable
-- **Performance Priority**: 90
 
 **Perplexity.ai**:
 - **Domain**: `www.perplexity.ai`
 - **Integration**: Button in ask toolbar
 - **Status**: Toggle to enable/disable
-- **Performance Priority**: 80
 
 #### Platform Toggle Effects
 - **Immediate**: Changes take effect immediately on open tabs
@@ -130,7 +134,8 @@ Control which AI platforms show the prompt library integration:
 
 Add prompt library support to any website with text inputs:
 
-![Custom Site Management Interface](../docs/screenshots/custom-site-management.png)
+<img width="378" height="297" alt="Custom Site Management Interface" src="https://github.com/user-attachments/assets/0d7d4d90-8fd2-41a6-ab87-b52b9276db31" />
+
 *Screenshot: Custom site management section*
 
 #### Adding Custom Sites
@@ -148,7 +153,8 @@ Add prompt library support to any website with text inputs:
 
 #### Advanced Custom Site Configuration
 
-![Advanced Custom Site Settings](../docs/screenshots/advanced-custom-site-settings.png)
+<img width="384" height="511" alt="Advanced Custom Site Settings" src="https://github.com/user-attachments/assets/e63d5ea4-a9ea-4220-bd29-4d0e78b5c5be" />
+
 *Screenshot: Advanced positioning and configuration options*
 
 **Element Picker Tool**:
@@ -167,11 +173,6 @@ Add prompt library support to any website with text inputs:
 | **Z-Index** | Layering priority | 1 to 2,147,483,647 |
 | **Description** | Custom notes | Optional memo field |
 
-**Testing and Preview**:
-- **"Test Positioning" Button**: Shows 3-second preview
-- **Element Count Display**: Shows how many elements matched
-- **Real-time Validation**: Immediate feedback on selector validity
-
 ### Permission Management
 
 #### Automatic Permission Requests
@@ -180,7 +181,8 @@ When adding custom sites:
 - **User Control**: You can grant or deny permissions
 - **Security First**: Extension only requests necessary permissions
 
-![Permission Request Dialog](../docs/screenshots/permission-request-dialog.png)
+<img width="475" height="226" alt="Permission Request Dialog" src="https://github.com/user-attachments/assets/dd1a8c8e-b05b-4b71-b3ff-165c8c9555b3" />
+
 *Screenshot: Chrome permission request for custom site*
 
 #### Manual Permission Management
@@ -196,8 +198,10 @@ Advanced users can manage permissions directly:
 
 Keep track of your prompt library size and Chrome's storage limits:
 
-![Storage Usage Monitor](../docs/screenshots/storage-usage-monitor.png)
+<img width="384" height="203" alt="Storage Usage Monitor" src="https://github.com/user-attachments/assets/46d5931b-10e6-4eb7-9797-8d8d42b03092" />
+
 *Screenshot: Storage usage indicator with breakdown*
+
 
 #### Storage Information Display
 - **Usage Bar**: Visual representation of storage consumption
@@ -216,7 +220,8 @@ Keep track of your prompt library size and Chrome's storage limits:
 
 Protect your prompt library with comprehensive backup capabilities:
 
-![Backup Export Interface](../docs/screenshots/backup-export-interface.png)
+<img width="386" height="157" alt="Backup Export Interface" src="https://github.com/user-attachments/assets/5e4fc584-1f52-48f4-b07d-cba51fc7cf7c" />
+
 *Screenshot: Data export and backup options*
 
 #### Export Functionality
@@ -253,9 +258,6 @@ Protect your prompt library with comprehensive backup capabilities:
 
 #### Import and Restore System
 
-![Import Restore Interface](../docs/screenshots/import-restore-interface.png)
-*Screenshot: Data import interface with validation*
-
 **Import Process**:
 1. **File Selection**: Choose JSON backup file
 2. **Validation**: Automatic format and integrity checking
@@ -289,7 +291,8 @@ When approaching storage limits:
    - Remove prompts older than specified date
    - Clear all uncategorized prompts
 
-![Data Cleanup Interface](../docs/screenshots/data-cleanup-interface.png)
+<img width="380" height="157" alt="Data Cleanup Interface" src="https://github.com/user-attachments/assets/44e5dbdd-4ad8-4164-ad59-0272ab985db3" />
+
 *Screenshot: Data cleanup suggestions and options*
 
 #### Complete Reset Option
@@ -305,7 +308,8 @@ When approaching storage limits:
 
 Enable detailed logging and diagnostic features for troubleshooting:
 
-![Debug Mode Interface](../docs/screenshots/debug-mode-interface.png)
+<img width="386" height="231" alt="Debug Mode Interface" src="https://github.com/user-attachments/assets/1ac2df55-80ff-4a42-9ea3-2155a0ff2d4d" />
+
 *Screenshot: Debug mode toggle and status indicator*
 
 #### Debug Features
@@ -344,46 +348,6 @@ window.__promptLibraryDebug?.testInsertion?.('test content');
 #### Extension Metadata
 View technical information about the extension:
 - **Version Number**: Current extension version
-- **Build Information**: Development build details
-- **Chrome Compatibility**: Supported Chrome version ranges
-- **Manifest Version**: Extension manifest version (V3)
-
-#### Performance Settings
-- **Animation Preferences**: Enable/disable UI animations
-- **Cache Management**: Control DOM query caching behavior
-- **Update Frequency**: Adjust how often extension checks for changes
-
-### Reset and Recovery Options
-
-#### Settings Reset
-**"Reset All Settings" Option**:
-- **Preserves Data**: Keeps all prompts and categories
-- **Restores Defaults**: Returns all settings to original values
-- **Immediate Effect**: Changes apply instantly
-- **Reversible**: Can be customized again after reset
-
-#### Complete Extension Reset
-**Nuclear Option**:
-- **Clear Everything**: Removes all data, settings, and customizations
-- **Fresh Installation State**: Returns extension to initial condition
-- **Cannot be Undone**: Permanent data loss without backup
-- **Export Reminder**: Strong warning to backup data first
-
-![Reset Options Interface](../docs/screenshots/reset-options-interface.png)
-*Screenshot: Reset options with appropriate warnings*
-
-## Settings Import/Export
-
-### Settings Portability
-- **Settings Only Export**: Export just configuration, not prompts
-- **Complete Export**: Both settings and data in one file
-- **Selective Import**: Import only settings from backup files
-- **Cross-Device Sync**: Manual synchronization between Chrome installations
-
-### Configuration Profiles
-- **Work Profile**: Professional settings and site configurations
-- **Personal Profile**: Casual use settings and themes
-- **Developer Profile**: Debug mode enabled with advanced features
 
 ## Keyboard Shortcuts for Settings
 
@@ -393,7 +357,3 @@ Navigate settings efficiently with keyboard:
 - **Enter**: Activate buttons and open dropdowns
 - **Escape**: Close settings and return to main interface
 - **Arrow Keys**: Navigate dropdown options
-
----
-
-**Next Steps**: Explore [Data Management](Data-Management.md) for detailed backup and restore procedures, or learn about [Custom Site Setup](Custom-Site-Setup.md) to add support for your favorite websites.
