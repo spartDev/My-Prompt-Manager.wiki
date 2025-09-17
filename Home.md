@@ -18,6 +18,7 @@ New to My Prompt Manager? Start here!
 ### Essential Features
 - **[Managing Prompts](Managing-Prompts)** - Create, edit, organize, and delete prompts
 - **[Using Prompts in AI Platforms](Using-Prompts-Across-AI-Platforms)** - Insert prompts into Claude, ChatGPT, and more
+- **[Custom Site Setup](Custom-Site-Setup)** - Add support for any website
 
 ---
 
