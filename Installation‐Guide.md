@@ -134,7 +134,8 @@ My Prompt Manager requests the following permissions:
 2. Look for the "My Prompts" button near the text input area
 3. Click it to open your prompt selector
 
-![Platform Integration Test](../docs/screenshots/platform-integration-test.png)
+<img width="898" height="378" alt="Platform Integration Test]" src="https://github.com/user-attachments/assets/a5799954-251e-47af-990d-8b824a2dc41e" />
+
 *Screenshot: My Prompts button on Claude.ai*
 
 ## Troubleshooting Installation
