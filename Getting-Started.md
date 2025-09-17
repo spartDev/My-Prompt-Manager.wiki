@@ -212,7 +212,3 @@ Now that you've got the basics:
 - **Export/Import**: Back up your prompts or share them
 - **Debug Mode**: Enable detailed logging if you encounter issues
 - **Custom Sites**: Add support for any website with text inputs
-
----
-
-**Ready to become a prompt management expert?** Continue with our [Basic Tutorial](Basic-Tutorial.md) for hands-on practice, or jump to any specific topic in our complete guide.
