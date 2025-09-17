@@ -357,3 +357,7 @@ Navigate settings efficiently with keyboard:
 - **Enter**: Activate buttons and open dropdowns
 - **Escape**: Close settings and return to main interface
 - **Arrow Keys**: Navigate dropdown options
+
+---
+
+**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
