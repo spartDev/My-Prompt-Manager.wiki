@@ -17,6 +17,7 @@ New to My Prompt Manager? Start here!
 
 ### Essential Features
 - **[Managing Prompts](Managing-Prompts)** - Create, edit, organize, and delete prompts
+- **[Category Management](Category-Management)** - Organize prompts with colors and categories
 
 ---
 
