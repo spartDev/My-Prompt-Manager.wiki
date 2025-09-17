@@ -179,7 +179,7 @@ Instead of scrolling through many prompts:
 **Up to Chrome's limit**: Approximately 5MB of storage, which typically holds 1000+ prompts. You'll see a warning when approaching the limit.
 
 ### "Can I use prompts on websites other than Claude/ChatGPT?"
-**Yes!** You can add custom sites through the settings. See [Custom Site Setup](Custom-Site-Setup.md) for details.
+**Yes!** You can add custom sites through the settings. See [Custom Site Setup](Custom-Site-Setup) for details.
 
 ## Quick Tips for New Users
 
