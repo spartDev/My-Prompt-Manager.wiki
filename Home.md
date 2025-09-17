@@ -2,7 +2,8 @@
 
 Welcome to the comprehensive user guide for **My Prompt Manager**, a powerful Chrome extension that revolutionizes how you manage and use text prompts across AI platforms.
 
-![Extension Screenshot - Main Interface](../docs/screenshots/main-interface.png)
+<img width="493" height="273" alt="main-interface" src="https://github.com/user-attachments/assets/ccfb66b7-ac7b-457d-b15e-9990a9393b6c" />
+
 *Screenshot: Main extension popup showing prompt library*
 
 ## 🚀 Quick Start
