@@ -296,4 +296,4 @@ For users with many prompts:
 
 ---
 
-**Next Steps**: Learn about [Category Management](Category-Management.md) to master prompt organization, or explore [Using Prompts](Using-Prompts.md) to optimize your workflow across AI platforms.
+**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
