@@ -14,7 +14,7 @@ This guide will help you install My Prompt Manager on your Chrome browser. The e
 2. Visit the [Chrome Web Store listing](https://chromewebstore.google.com/detail/my-prompt-manager/pkolfmhpehacbkphmhnbbfmfoehaikan?hl=en) for My Prompt Manager
 3. Click **"Add to Chrome"** button
 
-<img alt="Chrome Web Store Page" src="https://github.com/user-attachments/assets/496ffcf9-4b35-4815-a54b-30504fff6793" />
+<img height="450" alt="Chrome Web Store Page" src="https://github.com/user-attachments/assets/496ffcf9-4b35-4815-a54b-30504fff6793" />
 
 *Screenshot: Extension page on Chrome Web Store*
 
@@ -23,7 +23,8 @@ This guide will help you install My Prompt Manager on your Chrome browser. The e
 2. Click **"Add extension"** to confirm
 3. The extension icon will appear in your browser toolbar
 
-![Permission Dialog](../docs/screenshots/permission-dialog.png)
+<img width="653" height="358" alt="Permission Dialog" src="https://github.com/user-attachments/assets/552d34d9-71e4-4df0-803d-223d5b715183" />
+
 *Screenshot: Chrome permission confirmation dialog*
 
 ### Step 3: Verify Installation
@@ -31,7 +32,8 @@ This guide will help you install My Prompt Manager on your Chrome browser. The e
 2. If you don't see it, click the puzzle piece icon and pin the extension
 3. Click the extension icon to open the popup
 
-![Extension Icon Location](../docs/screenshots/extension-icon-toolbar.png)
+<img width="468" height="65" alt="Extension Icon Location" src="https://github.com/user-attachments/assets/850ab147-7a51-4cc2-be40-d3f577e77e7f" />
+
 *Screenshot: Extension icon in Chrome toolbar*
 
 ## Method 2: Developer Installation (Advanced Users)
