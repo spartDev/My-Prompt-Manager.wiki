@@ -27,6 +27,7 @@ New to My Prompt Manager? Start here!
 
 ### Configuration & Settings
 - **[Extension Settings](Extension-Settings)** - Customize appearance, behavior, and integrations
+- **[Data Management](Data-Management)** - Backup, restore, and manage your prompt library
 
 ---
 
