@@ -18,7 +18,7 @@ New to My Prompt Manager? Start here!
 ### Essential Features
 - **[Managing Prompts](Managing-Prompts)** - Create, edit, organize, and delete prompts
 - **[Category Management](Category-Management)** - Organize prompts with colors and categories
-- **[Search and Filtering](Search-and-Filtering.md)** - Find prompts quickly with powerful search
+- **[Search and Filtering](Search-and-Filtering)** - Find prompts quickly with powerful search
 - **[Using Prompts in AI Platforms](Using-Prompts-Across-AI-Platforms)** - Insert prompts into Claude, ChatGPT, and more
 - **[Custom Site Setup](Custom-Site-Setup)** - Add support for any website
 
