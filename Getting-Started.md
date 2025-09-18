@@ -2,9 +2,6 @@
 
 Welcome to My Prompt Manager! This guide will walk you through creating your first prompts and using them effectively across AI platforms.
 
-![Getting Started Hero](../docs/screenshots/getting-started-hero.png)
-*Get up and running with My Prompt Manager in just a few minutes*
-
 ## Your First 5 Minutes
 
 ### Step 1: Open the Extension
