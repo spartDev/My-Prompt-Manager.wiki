@@ -25,7 +25,7 @@ When configuring custom sites, the element picker includes multiple safety layer
 - The picker never extracts field contents—only structural information is stored (CSS selectors, position metadata).
 - Attempts are logged in session storage while debug mode is active to aid troubleshooting.
 
-See the in-depth [Element Picker Security](../docs/ELEMENT_PICKER_SECURITY.md) document for a technical breakdown.
+See the in-depth [Element Picker Security](https://github.com/spartDev/My-Prompt-Manager/blob/main/docs/ELEMENT_PICKER_SECURITY.md) document for a technical breakdown.
 
 ## Responsible Use
 
