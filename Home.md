@@ -30,6 +30,10 @@ New to My Prompt Manager? Start here!
 - **[Data Management](Data-Management)** - Backup, restore, and manage your prompt library
 - **[Privacy & Security](Privacy-&-Security)** - Understanding data storage and security features
 
+## 🆘 Help & Support
+
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[FAQ](FAQ)** - Frequently asked questions
 ---
 
 ## Need More Help?
