@@ -34,6 +34,10 @@ New to My Prompt Manager? Start here!
 
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 - **[FAQ](FAQ)** - Frequently asked questions
+
+## 📖 How-To Guides
+
+- Explore the articles above for common workflows—more guides will be added over time as the extension evolves.
 ---
 
 ## Need More Help?
