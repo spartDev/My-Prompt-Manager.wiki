@@ -38,6 +38,11 @@ New to My Prompt Manager? Start here!
 ## 📖 How-To Guides
 
 - Explore the articles above for common workflows—more guides will be added over time as the extension evolves.
+
+## 🔧 Technical Information
+
+- **[System Requirements](System-Requirements)** - Browser compatibility and requirements
+
 ---
 
 ## Need More Help?
