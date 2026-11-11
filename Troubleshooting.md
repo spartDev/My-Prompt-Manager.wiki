@@ -1,390 +1,103 @@
-# Troubleshooting Guide
+# Troubleshooting
 
-Having issues with My Prompt Manager? This comprehensive troubleshooting guide covers common problems and their solutions, organized by symptoms and severity.
+Start with the quick checks; most problems end there.
 
-## Quick Diagnostic Checklist
+## Quick checks
 
-Before diving into specific issues, run through this quick checklist:
+1. **Reload the AI site's tab.** Tabs opened before an install or an update don't have the extension yet.
+2. **Is the extension on?** `chrome://extensions/` → My Prompt Manager's switch.
+3. **Is the site on?** **Settings → AI sites**: its switch must be on.
+4. **Does Chrome allow the extension on that site?** `chrome://extensions/` → My Prompt Manager → **Details** → **Site access**.
+5. **Is Chrome up to date?** Version 116 or later (`chrome://settings/help`).
 
-### ✅ Basic System Check
-- [ ] Chrome browser version 114+ (check in `chrome://version/`)
-- [ ] Extension is enabled in `chrome://extensions/`
-- [ ] Extension has necessary permissions
-- [ ] Page has been refreshed after making changes
-- [ ] Other conflicting extensions are disabled temporarily
+## Installation
 
-### ✅ Extension Status Check
-- [ ] Extension icon visible in toolbar (pin if needed)
-- [ ] Extension popup opens when clicked
-- [ ] Extension shows prompt count > 0 (if you have prompts)
-- [ ] No error messages in browser console (`F12` → Console)
+### I can't find the extension's icon in the toolbar
+Click the puzzle piece icon in Chrome's toolbar, then the pin next to *My Prompt Manager*.
 
-## Extension Installation and Loading Issues
+### Clicking the icon does nothing
+- Try the other display: **Settings → Appearance → Open in** (**Side panel** or **Popup**). If you can't reach Settings, right-click the icon and choose to open the side panel.
+- In `chrome://extensions/`, turn the extension off and on again.
+- Still stuck? Restart Chrome.
 
-### Extension Not Visible in Toolbar
+### A build from source fails or won't load
+- Check `node --version`: Node.js 22 or later is needed.
+- Run `npm ci`, then `npm run build`, and load the `dist` folder.
+- After rebuilding, click the reload arrow on the extension's card in `chrome://extensions/`.
 
-**Symptoms**: Can't find My Prompt Manager icon in Chrome toolbar
+## Platform integration
 
-**Solutions**:
-1. **Pin the Extension**:
-   - Click the puzzle piece icon (⋯) in Chrome toolbar
-   - Find "My Prompt Manager" in the dropdown
-   - Click the pin icon to keep it visible permanently
+### The Prompts button doesn't appear on an AI site
+- Go through the [quick checks](#quick-checks).
+- Wait for the page to finish loading: some sites build their input area late.
+- Are you on a [supported address](Using-Prompts-Across-AI-Platforms#supported-platforms)? For example Perplexity is `www.perplexity.ai`. Other addresses need a [custom site](Custom-Site-Setup).
+- `//` in the input field opens the Prompt selector even if you can't see the button.
 
-2. **Check Extension Status**:
-   - Go to `chrome://extensions/`
-   - Ensure My Prompt Manager is enabled (toggle switch on)
-   - If grayed out, try disabling and re-enabling
+### The Prompts button is in the corner of the input field
+The site changed the row of buttons the Prompts button usually joins, so the button moved to the input field's bottom-right corner. It works the same. Please [report it](https://github.com/spartDev/My-Prompt-Manager/issues) with the site's name so the placement can be fixed.
 
-3. **Reinstall if Necessary**:
-   - Remove extension from `chrome://extensions/`
-   - Reinstall from Chrome Web Store
-   - Restore data from previous export if available
+### Typing `//` doesn't open the Prompt selector
+- `//` opens it only at the start of the field, or after a space or a line break (so the `//` of a web address doesn't).
+- The site must be on in **Settings → AI sites**.
 
-### Extension Popup Won't Open
+### The Prompt isn't inserted, or the confirmation says the Insertion failed
+- Click in the chat's input field, then try again.
+- Reload the tab: the site may have updated while it was open.
+- A failed Insertion is not counted in Analytics. If it keeps failing on one site, [report it](https://github.com/spartDev/My-Prompt-Manager/issues).
 
-**Symptoms**: Clicking extension icon does nothing or shows error
+### The Prompt replaced what I had typed
+That is how an Insertion works. Click **Undo** in the confirmation above the field right away to get your text back.
 
-**Immediate Solutions**:
-1. **Hard Refresh**: Press `Ctrl+Shift+R` (Windows) or `Cmd+Shift+R` (Mac)
-2. **Restart Chrome**: Close all Chrome windows and restart
-3. **Check for Errors**: Open browser console and look for error messages
+### A custom site stopped working
+The site has probably changed its layout. Open **Settings → AI sites**, remove the site and add it again with **Pick Element**. See [Custom Site Setup](Custom-Site-Setup#when-the-icon-does-not-appear).
 
-**Advanced Solutions**:
-1. **Clear Extension Data**:
-   - Right-click extension icon → "Options" or "Manage"
-   - Clear all extension data (will delete prompts - export first!)
-   - Restart Chrome and test
+## Storage and data
 
-2. **Permission Issues**:
-   - Go to `chrome://extensions/`
-   - Click "Details" on My Prompt Manager
-   - Check "Allow in incognito" if using private browsing
-   - Review site access permissions
+### "Storage is full" or a storage warning
+- Delete Prompts you don't need: **Analytics → Tidy up** lists the never-used ones and the duplicates.
+- Clear the usage history in Analytics.
+- Very long Prompts take the most room.
 
-### Developer Installation Problems
+See the limits in [Data Management](Data-Management#storage).
 
-**For users installing from source code**:
+### An import says "Invalid backup file"
+- Pick a `.json` file made by **Settings → Your data → Export**.
+- If you edited the file, check that it is still valid JSON (open it in a JSON validator), or go back to the original export.
 
-**Build Failures**:
-```bash
-# Clear and reinstall dependencies
-rm -rf node_modules package-lock.json
-npm install
+### Some Prompts were skipped during an import
+The import report lists each one with its reason — usually a Prompt longer than the limits (100-character title, 20,000-character content). Prompts are never cut, so shorten them in the file and import again.
 
-# Rebuild extension
-npm run build
+### "The Library could not be read"
+Settings shows this when Chrome's storage could not be read. Export is turned off so an empty Backup can't be written over a good one. Leave Settings and open it again; if it persists, restart Chrome.
 
-# Check if dist folder was created
-ls -la dist/
-```
+### I deleted something by mistake
+- A **Category**: click **Undo** in the Notification right away (Notifications must be on).
+- A **Prompt**: a deletion cannot be undone; [import](Data-Management#import-a-backup) your latest Backup to get it back.
 
-**Loading Unpacked Extension Errors**:
-- Ensure you're selecting the `dist` folder, not the root project folder
-- Check that `manifest.json` exists in the `dist` folder
-- Verify Node.js version is 18+ with `node --version`
+## Display
 
-## Platform Integration Issues
+### Wrong theme
+**Settings → Appearance → Theme**: **System** follows your computer, or force **Light** or **Dark**. On AI sites, the Prompt selector follows the site's own theme.
 
-### Prompt Button Not Appearing on AI Platforms
+### Notifications don't appear
+Check **Settings → Notifications → Show notifications**.
 
-**Symptoms**: Extension works in popup but no integration button on Claude/ChatGPT/Perplexity
+## Collect debug information
 
-#### For All Platforms:
+Before reporting a bug:
 
-**Check Site Enablement**:
-1. Open extension popup/side panel
-2. Click Settings (gear icon)
-3. Go to "Site Integration" section
-4. Ensure the platform is toggled ON
-5. Refresh the AI platform webpage
+1. Turn on **Settings → Advanced → Debug mode**.
+2. Reproduce the problem.
+3. Open the browser console (right-click → **Inspect** → **Console**) on the AI site, or on the extension (right-click inside the side panel or popup → **Inspect**).
+4. Copy the messages, and turn Debug mode off again.
 
-**Permission Verification**:
-- When visiting a new AI platform, Chrome may request permissions
-- Look for notification bar at top of browser
-- Click "Allow" to grant necessary permissions
-- Manual permission management in `chrome://extensions/` → Details → Permissions
-
-#### Platform-Specific Solutions:
-
-**Claude.ai**:
-- Wait for page to fully load before expecting button
-- Look for "My Prompts" button next to Research button
-- If missing, try starting a new conversation
-- Clear site cookies if persistent issues
-
-**ChatGPT**:
-- Ensure you're in a chat conversation, not settings pages
-- Look for small icon in input area toolbar
-- Try switching between different chat conversations
-- Disable other ChatGPT browser extensions temporarily
-
-**Perplexity.ai**:
-- Button appears in the ask input area
-- Wait a few seconds after page load
-- Try asking a question first to activate input area
-- Check for "My Prompts" text button
-
-### Prompt Insertion Not Working
-
-**Symptoms**: Modal opens, prompts visible, but clicking them doesn't insert text
-
-#### Universal Solutions:
-
-**Focus and Timing**:
-1. **Click in text input** area before opening prompt selector
-2. **Wait for modal** to fully load before selecting prompts
-3. **Close other modals** or popups on the platform
-4. **Try keyboard selection**: Use arrow keys + Enter instead of mouse click
-
-**Debug Mode Activation**:
-1. Open browser console (`F12`)
-2. Type: `localStorage.setItem('prompt-library-debug', 'true')`
-3. Refresh page and try inserting prompt
-4. Check console for detailed error messages
-
-#### Platform-Specific Insertion Issues:
-
-**Claude.ai Insertion Problems**:
-- **Rich Editor Issues**: Claude uses ProseMirror - try clicking directly in editor area
-- **Format Problems**: Prompts with special formatting may need simplification
-- **Multiple Insertion**: If text appears twice, refresh page and try again
-
-**ChatGPT Insertion Problems**:
-- **React State Issues**: Ensure ChatGPT interface has finished loading
-- **Input Focus**: Click directly in message input textarea
-- **Extension Conflicts**: Disable other ChatGPT-related extensions
-
-**Perplexity Insertion Problems**:
-- **ContentEditable Issues**: These are more complex than regular textareas
-- **Timing Sensitivity**: Wait longer after page load
-- **Selection Issues**: Try clearing any existing text in input first
-
-## Storage and Data Issues
-
-### Storage Quota Exceeded
-
-**Symptoms**: Warning about storage limits, cannot save new prompts
-
-**Immediate Solutions**:
-1. **Export Data First**: Always backup before cleanup
-   - Settings → Data Management → Export Data
-   - Save the JSON file somewhere safe
-
-2. **Clean Up Prompts**:
-   - Delete unused or duplicate prompts
-   - Remove overly long prompts (break into smaller ones)
-   - Clean up unused categories
-
-3. **Check Storage Usage**:
-   - Settings → Data Management
-   - Review storage usage bar
-   - Identify largest data consumers
-
-**Long-term Solutions**:
-- **Regular Maintenance**: Monthly cleanup of unused prompts
-- **External Storage**: Export subsets of prompts for different projects
-- **Efficient Organization**: Better categories reduce search needs
-
-### Data Import/Export Problems
-
-**Import Failures**:
-```
-Common Error Messages:
-- "Invalid file format"
-- "File too large"
-- "Corrupted backup data"
-- "Version mismatch"
-```
-
-**Solutions**:
-1. **File Validation**:
-   - Ensure file is valid JSON format
-   - Check file isn't corrupted (try opening in text editor)
-   - Verify file size is reasonable (< 5MB)
-
-2. **Format Verification**:
-   ```json
-   {
-     "version": "1.2.0",
-     "exportDate": "2024-12-16T10:30:00.000Z",
-     "prompts": [...],
-     "categories": [...]
-   }
-   ```
-
-3. **Incremental Import**:
-   - If a large file fails, try importing a smaller subset first
-   - Import categories before prompts when splitting files
-   - If issues persist, restore a fresh backup and re-export from the source machine
-
-**Export Issues**:
-- **Download Failures**: Check browser download settings
-- **Empty Exports**: Ensure you have prompts to export
-- **Permission Errors**: Check browser file access permissions
-
-### Data Corruption Recovery
-
-**Symptoms**: Extension loads but shows empty library, error messages, or crashes
-
-**Emergency Recovery**:
-1. **Don't Panic**: Data might still be recoverable
-2. **Avoid Making Changes**: Don't add/delete anything yet
-3. **Check Browser Storage**: Data might still exist in Chrome storage
-
-**Recovery Methods**:
-1. **Soft Reset**:
-   - Disable and re-enable extension in `chrome://extensions/`
-   - Restart Chrome browser
-   - Check if data reappears
-
-2. **Hard Reset** (Last Resort):
-   - Export any visible data first
-   - Clear all extension data from settings
-   - Import from previous backup
-
-## Performance and User Interface Issues
-
-### Extension Running Slowly
-
-**Symptoms**: Slow loading, laggy interface, high memory usage
-
-**Performance Solutions**:
-1. **Large Library Optimization**:
-   - Use search instead of scrolling through many prompts
-   - Break large categories into smaller, more specific ones
-   - Remove unused prompts to reduce data processing
-
-2. **Browser Optimization**:
-   - Close unused tabs to free memory
-   - Restart Chrome to clear memory leaks
-   - Check Task Manager (`Shift+Esc`) for memory usage
-
-3. **Extension Conflicts**:
-   - Temporarily disable other extensions
-   - Identify conflicts with other productivity tools
-   - Use Chrome's incognito mode for testing
-
-### Interface Display Problems
-
-**Modal Position Issues**:
-- **Off-screen Modal**: Zoom out or resize browser window
-- **Blocked by Other Elements**: Close other popups/modals on platform
-- **Theme Conflicts**: Try switching light/dark mode
-
-**Text Display Problems**:
-- **Truncated Text**: Increase window size or zoom out
-- **Overlapping Elements**: Try different browser zoom levels
-- **Font Issues**: Check browser font settings and accessibility options
-
-## Advanced Troubleshooting
-
-### Browser Console Debugging
-
-**Accessing Console**:
-1. Press `F12` or right-click → "Inspect"
-2. Go to "Console" tab
-3. Look for red error messages
-4. Copy error messages for support
-
-**Enable Debug Mode**:
-```javascript
-// Enable detailed logging
-localStorage.setItem('prompt-library-debug', 'true');
-
-// Check extension status
-window.__promptLibraryDebug?.getInstance();
-```
-
-**Useful Debug Commands**:
-```javascript
-// Check if extension is initialized
-window.__promptLibraryDebug?.isInitialized();
-
-// Force reinitialization
-window.__promptLibraryDebug?.reinitialize();
-
-// Clean shutdown
-window.__promptLibraryDebug?.cleanup();
-```
-
-### Extension Context Issues
-
-**Symptoms**: Extension works sometimes but fails intermittently
-
-**Context Loss Problems**:
-- **Service Worker Sleep**: Chrome may suspend background script
-- **Page Navigation**: SPA navigation can break injection
-- **Tab Switching**: Extension context may reset
-
-**Solutions**:
-1. **Force Reinitialization**:
-   - Refresh the AI platform page
-   - Toggle extension off/on in `chrome://extensions/`
-   - Wait a few seconds between actions
-
-2. **Persistent Issues**:
-   - Check Chrome version (ensure 114+)
-   - Look for conflicting extensions
-   - Try Chrome Canary for testing
-
-### Custom Site Configuration Issues
-
-**Element Picker Not Working**:
-- **Security Blocks**: Some sites prevent element selection
-- **Dynamic Content**: Wait for page to fully load
-- **Complex Layouts**: Try selecting simpler parent elements
-
-**Positioning Problems**:
-- **Refresh Required**: Save the site, then reload the target page to see the updated placement
-- **Offset Adjustment**: Fine-tune X/Y coordinates in the settings panel if the button is slightly off
-- **Z-index Issues**: Increase the z-index value when surrounding UI overlaps the prompt button
-
-## Error Message Reference
-
-### Common Error Messages and Solutions
-
-| Error Message | Cause | Solution |
-|---------------|-------|----------|
-| "Storage quota exceeded" | Too much data stored | [Clean up prompts](#storage-quota-exceeded) |
-| "Extension context lost" | Chrome suspended extension | Refresh page, restart Chrome |
-| "Cannot access storage" | Permissions issue | Check extension permissions |
-| "Invalid prompt data" | Corrupted data | [Data corruption recovery](#data-corruption-recovery) |
-| "Platform not supported" | Site not configured | Check site integration settings |
-| "Insertion failed" | Text input issues | [Prompt insertion problems](#prompt-insertion-not-working) |
-
-### Debug Information Collection
-
-**For Support Requests**, collect this information:
-1. **Chrome version**: `chrome://version/`
-2. **Extension version**: Check in `chrome://extensions/`
-3. **Platform URL**: Which AI platform you're using
-4. **Error messages**: From browser console
-5. **Steps to reproduce**: Exact sequence that causes issue
-
-## Getting Additional Help
-
-### Before Contacting Support
-
-1. **Check FAQ**: Review [FAQ](FAQ) for common questions
-2. **Search Issues**: Look through [GitHub Issues](https://github.com/spartDev/My-Prompt-Manager/issues) for similar problems
-3. **Try Incognito**: Test in Chrome incognito mode to rule out conflicts
-
-### Reporting Issues
-
-**Create Effective Bug Reports**:
-1. **Clear Title**: Describe the problem concisely
-2. **Steps to Reproduce**: Exact sequence of actions
-3. **Expected Behavior**: What should happen
-4. **Actual Behavior**: What actually happens
-5. **System Information**: Chrome version, OS, extension version
-6. **Screenshots/Videos**: Visual evidence when helpful
-
-### Community Resources
-
-- **Issue Tracker**: Report bugs and request features
-- **Wiki**: This documentation for comprehensive guides
-
----
-
-**Still having issues?** Visit our [FAQ](FAQ) for additional common questions or open a ticket on GitHub with detailed logs.
+## Report a problem
+
+Open an [issue on GitHub](https://github.com/spartDev/My-Prompt-Manager/issues) with:
+
+- the extension's version (in the **Settings** header) and Chrome's version;
+- the site, and what you did, step by step;
+- what you expected, and what happened;
+- the console messages, and a screenshot if useful.
+
+Never paste a Prompt holding private information.

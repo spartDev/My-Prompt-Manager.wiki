@@ -1,184 +1,88 @@
-# Using Prompts Across AI Platforms
+# Using Prompts on AI Platforms
 
-Learn how to effectively use your prompt library across different AI platforms, understand platform-specific features, and master the prompt insertion workflow.
+On an AI chat site, the extension adds a **Prompts** button to the chat's input area. From there — or by typing `//` — you open the **Prompt selector** and insert a Prompt into the input field.
 
-## How Platform Integration Works
+## Supported Platforms
 
-### Automatic Detection
-My Prompt Manager automatically recognizes supported AI platforms and adds native-looking interface elements:
+These work out of the box, with no setup:
 
-- **Real-time Detection**: Extension activates when you visit supported sites
-- **Native Integration**: UI elements match each platform's design system
-- **Smart Positioning**: Buttons appear in logical, accessible locations
-- **Theme Synchronization**: Automatically matches light/dark themes
+| Platform | Address |
+|---|---|
+| Claude | `claude.ai` |
+| ChatGPT | `chatgpt.com` |
+| Google Gemini | `gemini.google.com` |
+| Perplexity | `www.perplexity.ai` |
+| Mistral AI (Le Chat) | `chat.mistral.ai` |
+| Microsoft Copilot | `copilot.microsoft.com` |
+| Microsoft 365 Copilot | `m365.cloud.microsoft` |
 
-### Universal Prompt Selector
-All platforms use the same consistent prompt selector interface:
+Each one can be turned off in **Settings → AI sites**. Any other website can be added as a [custom site](Custom-Site-Setup).
 
-<img width="421" height="380" alt="Prompt Selector Interface" src="https://github.com/user-attachments/assets/80257352-9a7c-47a9-a96c-028215ea4a67" />
+## Open the Prompt selector
 
-*Screenshot: Universal prompt selector modal*
+Two ways:
 
-## Claude.ai Integration
+- **Click the Prompts button** the extension adds to the chat's input area, with the site's other buttons (attach, voice…).
 
-### Finding the My Prompts Button
-On Claude.ai, the "My Prompts" button appears in the message toolbar:
+  <img src="images/platform-icon.png" width="640" alt="The Prompts button in a chat's input area">
 
-<img width="670" height="62" alt="Claude Integration Location" src="https://github.com/user-attachments/assets/3452f4e1-9446-4553-bed2-74ccafb5a84e" />
+  If the site has moved its buttons, the button goes to the bottom-right corner of the input field instead.
+- **Type `//`** in the input field. It works at the start of the field or after a space or a line break, so the `//` in `https://` never opens it. The two slashes are removed when the selector opens.
 
-*Screenshot: My Prompts button location on Claude.ai*
+<img src="images/selector-light.png" width="800" alt="The Prompt selector open on an AI chat, light theme">
 
-- **Location**: Next to the Research button in the bottom toolbar
-- **Appearance**: Native button matching Claude's design system
-- **Behavior**: Opens prompt selector modal on click
+<img src="images/selector-dark.png" width="800" alt="The Prompt selector, dark theme">
 
-### Using Prompts in Claude
+## The Prompt selector
 
-#### Step-by-Step Process
-1. **Navigate to Claude.ai** and start or continue a conversation
-2. **Click "My Prompts"** button in the message toolbar
-3. **Search or browse** your prompt library in the modal
-4. **Select a prompt** by clicking on it
-5. **The prompt is inserted** into Claude's message input
-6. **Customize if needed** and send the message
+The selector follows the site's light or dark theme. At the top, tabs group your Prompts:
 
-![Claude Prompt Insertion Demo](https://github.com/user-attachments/assets/23a90479-cda1-4640-870f-19fdea711e9a)
+| Tab | Lists |
+|---|---|
+| **All** | Every Prompt |
+| **Pinned** | Your Pinned Prompts |
+| **Recent** | The 5 Prompts you inserted most recently, latest first |
+| *one per Category* | The Prompts of that Category |
 
-*GIF: Complete workflow of inserting a prompt in Claude*
+Type to search: the search looks inside the active tab, in titles and content.
 
-## ChatGPT Integration
+### Keyboard
 
-### Finding the Prompt Button
-On ChatGPT, the extension appears as a small icon in the input area:
+The selector works without a mouse; the shortcuts are shown at its bottom.
 
-<img width="195" height="90" alt="ChatGPT Integration Location" src="https://github.com/user-attachments/assets/241e6a0c-56ad-4bbc-9613-cff8bfcc7ee6" />
+| Key | Action |
+|---|---|
+| **↑ ↓** | Choose a Prompt |
+| **← →** | Previous / next tab |
+| **Enter** | Insert the chosen Prompt |
+| **Esc** | Close the selector (or go back from the Variables form) |
+| *typing* | Search |
 
-*Screenshot: Extension icon location in ChatGPT*
+## Insert a Prompt
 
-- **Location**: In the input toolbar area
-- **Appearance**: Small icon button matching ChatGPT's style
+1. Choose a Prompt and press **Enter**, or click it.
+2. If the Prompt has [Variables](Managing-Prompts#variables), a short form asks for each value. Fill them in and press **Enter** (*Insert into the chat ↵*). **Esc** goes back to the list.
+3. The Prompt is written into the input field, **replacing what the field held**, exactly as you saved it (with your Variables filled in).
+4. Review it, edit it if you like, and send it yourself: the extension never sends a message for you.
 
-### Using Prompts in ChatGPT
+### Undo
 
-#### Step-by-Step Process
-1. **Open ChatGPT.com** and navigate to a chat
-2. **Look for the prompt icon** in the input area toolbar
-3. **Click the icon** to open your prompt library
-4. **Select your desired prompt** from the modal
-5. **The prompt appears** in the ChatGPT input field
-6. **Edit if necessary** and submit
+Right after an Insertion, a short confirmation appears above the input field, with **Undo**. Click it to put back the text the field held before. (The use still counts in Analytics.)
 
-![ChatGPT Prompt Insertion Demo](https://github.com/user-attachments/assets/81472add-29d9-414e-84da-d4428a9e6de3)
+If an Insertion fails, the confirmation says so, and no use is counted.
 
-*GIF: Inserting prompts into ChatGPT*
+## What gets counted
 
-## Perplexity.ai Integration
+Each Insertion adds one use to the Prompt: it feeds the use count on its card, the **Most Used** filter, the **Recent** tab and [Analytics](Analytics). Copying a Prompt from the Library is not counted.
 
-### Finding the My Prompts Button
-On Perplexity, the button appears in the ask toolbar:
+## If something does not work
 
-<img width="627" height="62" alt="Perplexity Integration Location]" src="https://github.com/user-attachments/assets/220846b5-3e9f-432e-bd2d-25bf4fc07cd5" />
+- **No Prompts button on the site**: reload the tab; check that the site is on in **Settings → AI sites**.
+- **The Prompts button is in the corner of the input field instead of with the other buttons**: the site changed its layout. Everything still works; please [report it](https://github.com/spartDev/My-Prompt-Manager/issues) so the placement can be updated.
+- **`//` does not open the selector**: type it at the start of the field or after a space.
 
-*Screenshot: My Prompts button on Perplexity.ai*
-
-- **Location**: In the grid layout near the ask input
-- **Appearance**: Button with "My Prompts" text
-- **Design**: Matches Perplexity's design tokens and animations
-
-### Using Prompts in Perplexity
-
-#### Step-by-Step Process
-1. **Visit Perplexity.ai** and prepare to ask a question
-2. **Click "My Prompts"** in the ask toolbar
-3. **Browse your prompt library** in the selector modal
-4. **Click your chosen prompt** to insert it
-5. **The prompt fills** the contenteditable ask input
-6. **Submit your enhanced question** to Perplexity
-
-![Perplexity Prompt Insertion Demo](https://github.com/user-attachments/assets/f0c610b5-7dbf-4f0d-b4da-ec39c3463ff1)
-
-*GIF: Using prompts to enhance Perplexity queries*
-
-
-## Keyboard Navigation
-
-### Universal Shortcuts
-These shortcuts work across all platforms:
-
-| Shortcut | Action |
-|----------|--------|
-| **Escape** | Close prompt selector |
-| **↑/↓ Arrows** | Navigate prompt list |
-| **Enter** | Select highlighted prompt |
-| **Tab** | Navigate modal elements |
-| **Typing** | Auto-focus search and filter |
-
-### Accessibility Features
-- **Screen Reader Support**: Full ARIA labeling and semantic HTML
-- **Focus Management**: Logical tab order and visual focus indicators
-- **High Contrast**: Supports system high contrast modes
-- **Keyboard-Only Operation**: Complete functionality without mouse
-
-## Troubleshooting Platform Integration
-
-### Common Issues and Solutions
-
-#### Prompt Button Not Appearing
-
-**Symptoms**: Extension icon/button missing on supported platform
-**Causes & Solutions**:
-
-1. **Site Not Enabled**
-   - Go to extension settings → Site Integration
-   - Ensure the platform is toggled ON
-   - Refresh the webpage
-
-2. **Extension Permissions**
-   - Chrome may ask for permission to access the site
-   - Click "Allow" when prompted
-   - Manually grant permissions in `chrome://extensions/`
-
-3. **Dynamic Content Loading**
-   - Some platforms load content asynchronously
-   - Wait a few seconds and refresh the page
-   - Check browser console for error messages
-
-#### Prompt Insertion Not Working
-
-**Symptoms**: Modal opens but clicking prompts doesn't insert text
-**Causes & Solutions**:
-
-1. **Input Focus Issues**
-   - Click in the text input area before opening prompt selector
-   - Ensure cursor is positioned where you want text inserted
-
-2. **Platform Updates**
-   - AI platforms frequently update their interfaces
-   - Try refreshing the page to reload the extension
-   - Check for extension updates
-
-3. **Complex Text Formatting**
-   - Some prompts with special characters may not insert properly
-   - Try simplifying the prompt content
-   - Remove any HTML or markdown formatting
-
-## Best Practices for Cross-Platform Use
-
-### Prompt Design for Multiple Platforms
-
-#### Universal Prompts
-Design prompts that work well across all platforms:
-- **Clear Instructions**: Be explicit about desired behavior
-- **Platform-Agnostic Language**: Avoid platform-specific references
-- **Flexible Format**: Structure that adapts to different interfaces
-
-### Workflow Optimization
-
-#### Library Organization
-- **Platform Categories**: Create categories for platform-specific prompts
-- **Use Case Categories**: Organize by task type rather than platform
-- **Hybrid Approach**: Combine both organizational methods
+More in [Troubleshooting](Troubleshooting#platform-integration).
 
 ---
 
-**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
+**Related**: [Custom Site Setup](Custom-Site-Setup) · [Managing Prompts](Managing-Prompts) · [Analytics](Analytics)

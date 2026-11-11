@@ -1,41 +1,40 @@
 # Category Management
 
-Keep related prompts together with color-coded categories. Categories help you filter the library in seconds and stay organised as your collection grows.
+Categories group your Prompts by color. Every Prompt is in exactly one Category, and each Category is a filter in the Library and a tab in the Prompt selector.
 
-## Where to Manage Categories
+Open the **Categories** Section from the tab bar. Its header shows how many Categories you have.
 
-**Library header**: Click the "Manage Categories" button to open the category manager.
+<p align="center"><img src="images/categories.png" width="320" alt="The Categories Section">&nbsp;&nbsp;<img src="images/category-sheet.png" width="320" alt="Creating a Category"></p>
 
-<img width="369" height="76" alt="Category manager button" src="https://github.com/user-attachments/assets/bafef3f1-256c-49a2-a9a7-933d421cd762" />
+## Create a Category
 
-*Create, rename, and remove categories from the library header*
+1. In **Categories**, click **Add category** under the list. A sheet rises from the bottom.
+2. Type a name (up to **50 characters**).
+3. Pick one of the **12 colors**.
+4. Click **Create**.
 
-## Creating Categories
+You can also create a Category while writing a Prompt: click **+ New category** among the Category chips of the editor.
 
-1. Open the category manager.
-2. Enter a name (up to 50 characters) and optionally pick a colour swatch.
-3. Click **Add**.
-4. Save — the new category becomes available immediately in the prompt forms and filters.
+Names are unique, ignoring case: *Writing* and *writing* are the same Category.
 
-<img width="396" height="467" alt="Create a new category" src="https://github.com/user-attachments/assets/a8fcdfbd-1e38-4018-ae04-7993ddde2096" />
-*Create categories*
+## Rename or recolor a Category
 
-## Renaming or Recolouring
+Click the Category in the list. The same sheet opens: change the name or the color and save. Every Prompt in it follows at once.
 
-- Select the category in the list, edit the name and press enter to save.
-- All prompts assigned to that category update instantly; there is no need to edit them individually.
+## Delete a Category
 
-## Deleting Categories
+Click the Category, then **Delete** in its sheet. Its Prompts are not deleted: they move to **Uncategorized**.
 
-- Use the delete action within the category manager.
-- Prompts assigned to the deleted category automatically move to **Uncategorized**, so nothing is lost.
-- The built-in **Uncategorized** category cannot be removed.
+Deleted the wrong one? Click **Undo** in the Notification that confirms the deletion: the Category comes back, with its Prompts. (With Notifications turned off in Settings, the extension asks you to confirm instead.)
 
-## Best Practices
+**Uncategorized** is the default Category. It cannot be deleted.
 
-- Start broad (e.g. “Writing”, “Support”, “Coding”) before creating many niche categories.
-- Keep colours visually distinct so you can scan prompt cards at a glance.
-- Agree on naming conventions if you share backups with teammates.
-- Review the list periodically — merging redundant categories keeps filters useful.
+## Tips
 
-Need more ways to stay organised? See [Managing Prompts](Managing-Prompts) for additional workflow tips.
+- Start with a few broad Categories (*Writing*, *Code*, *Support*) and split them later.
+- Give neighboring Categories clearly different colors: the color is what you scan for in the Prompt selector.
+- The **Categories** chart in [Analytics](Analytics) shows which Categories you actually use.
+
+---
+
+**Related**: [Managing Prompts](Managing-Prompts) · [Search and Filtering](Search-and-Filtering)

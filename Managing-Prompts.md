@@ -1,299 +1,95 @@
 # Managing Prompts
 
-Master the art of creating, organizing, and maintaining your personal prompt library with My Prompt Manager's comprehensive prompt management system.
+Everything about a Prompt: writing it, editing it, using Variables, pinning, copying, sharing and deleting.
 
-## Creating Prompts
+## A Prompt card
 
-### The Add Prompt Form
+Each Prompt in the Library is a card showing:
 
-Access the prompt creation form by clicking the **"+ Add Prompt"** button from the main library view.
+- its **title** — click it to open the Prompt in the editor
+- its **Category**, as a colored chip
+- the start of its **content**, with your search words highlighted
+- its **Variables**, if it has any
+- how many times it was **used** (inserted into an AI chat), or *Never used*
 
-![Add Prompt Form Interface](https://github.com/user-attachments/assets/7aa23435-38e5-4013-a595-366ca27bb9da)
+and three actions:
 
-*Screenshot: Complete add prompt form with all fields visible*
+| Action | What it does |
+|---|---|
+| ☆ **Pin to top** | Pins the Prompt: it stays above the others in the Library |
+| **Copy** | Copies the content to the clipboard, exactly as saved |
+| **Share** | Copies a [Share code](#share-a-prompt) for this Prompt |
 
-#### Required Fields
+<p align="center"><img src="images/card.png" width="436" alt="A pinned Prompt card with a Variable and its use count"></p>
 
-**Content** (Up to 10,000 characters)
-- The actual text of your prompt
-- Supports multi-line text and special characters
-- Real-time character counter shows remaining space
-- Cannot be empty (validation prevents saving)
+## Create a Prompt
 
-#### Optional Fields
+In the Library, click **+ New**. The editor rises from the bottom of the window.
 
-**Title** (Up to 100 characters)
-- Custom name for easy identification
-- If left blank, auto-generated from first 50 characters of content
-- Appears prominently on prompt cards
-- Helps with search and organization
+| Field | Rules |
+|---|---|
+| **Title** | Optional, up to **100 characters**. Left empty, the Prompt is named from the start of its content. |
+| **Content** | Required, up to **20,000 characters**. Line breaks and spaces are kept. |
+| **Category** | One Category per Prompt. Pick a chip, or click **+ New category** to create one without leaving the editor. |
 
-**Category**
-- Dropdown selection of available categories
-- Defaults to "Uncategorized" if no other categories exist
-- Create new categories via [Category Management](Category-Management.md)
-- Affects filtering and visual organization
+Save with **Save** or **⌘S** (Ctrl+S). **Esc** closes the editor; if you typed something, it asks before throwing it away.
 
-### Form Validation and Feedback
+### Your text is kept exactly as you wrote it
 
-#### Form Validation
-The form provides feedback:
+What you save is what gets inserted: the extension never reformats, trims or "cleans" a Prompt's content, not when it shows it, copies it or inserts it.
 
-<img width="391" height="571" alt="Screenshot 2025-09-17 at 22 10 27" src="https://github.com/user-attachments/assets/cdf1bbbc-4b69-4604-9890-5d4e43b73370" />
+The one thing it removes, once, when the text comes in, is **hidden characters**: invisible Unicode characters that can change how text is read (control characters, invisible direction marks…). They are often pasted by accident, and nobody can see them. Ordinary characters that happen to be invisible — the joiners inside emoji, the marks Hebrew and Arabic need — are kept.
 
-*Screenshot: Form showing validation states for different fields*
+Text longer than the limits is refused, never cut.
 
-- **Character Counters**: Show remaining characters for title and content
-- **Error States**: Red borders and error messages for invalid input
-- **Success States**: Green indicators when validation passes
-- **Save Button**: Disabled until all validation requirements are met
+## Variables
 
-#### Error Messages
-- **Empty Content**: "Content is required and cannot be empty"
-- **Content Too Long**: "Content must be 10,000 characters or less (currently: X)"
-- **Title Too Long**: "Title must be 100 characters or less (currently: X)"
+A **Variable** is a placeholder written between double braces in the content:
 
-### Advanced Creation Features
+```
+Write a {{tone}} email to {{recipient}} about {{topic}}.
+```
 
-#### Auto-Title Generation
-When you leave the title field empty:
-1. Extension automatically creates a title from your content
-2. Uses the first 50 characters, ending at word boundaries
-3. Removes excessive whitespace and line breaks
-4. Shows preview in the form before saving
+- The editor highlights Variables as you type, and lists them under the content.
+- When you insert the Prompt on an AI site, the Prompt selector asks you for each value, then inserts the filled-in text.
+- Copying a Prompt from the Library copies it **with** the `{{…}}` placeholders, as written.
 
-#### Duplicate Detection
-The extension helps prevent duplicate prompts:
+Use simple names (`topic`, `audience`, `language`). The same Variable written twice is asked once.
 
-<img width="400" height="800" alt="Duplicate Warning Dialog]" src="https://github.com/user-attachments/assets/e963c561-62dc-4b58-bba9-2fe10b3ec1ee" />
+## Edit a Prompt
 
-*Screenshot: Warning dialog when similar prompt is detected*
+Click the Prompt's title on its card. The same editor opens, filled in. **Save** stays off until you change something.
 
-- Uses Levenshtein distance algorithm to find similar content
-- Warns when creating prompts very similar to existing ones
-- Shows the similar prompt for comparison
-- Options to continue anyway or modify your prompt
+## Pin a Prompt
 
-## Editing Prompts
+Click the ☆ on a card. A **Pinned Prompt** appears before the others whatever sort order you chose, and has its own **Pinned** filter in the Library and its own **Pinned** tab in the Prompt selector. Click the star again to unpin it.
 
-### Accessing the Edit Form
-Edit any prompt by:
-- Clicking the **pencil icon** on prompt cards
-- Selecting "Edit" from prompt context menus
-- Using keyboard navigation with Tab and Enter
+## Copy a Prompt
 
-![Edit Prompt Interface](https://github.com/user-attachments/assets/e34b8fea-6ec0-4295-bafe-d5eb99c8b0df)
+Click **Copy** on the card. The content goes to the clipboard exactly as saved. Copying does not count as a use in Analytics; only an Insertion on an AI site does.
 
-### Edit Form Features
+## Share a Prompt
 
-#### Change Detection
-The edit form tracks modifications:
-- **Save button** remains disabled until changes are detected
-- **Visual indicators** show which fields have been modified
-- **Unsaved changes warning** when attempting to close with changes
+1. Click **Share** on the card. A **Share code** is copied to your clipboard.
+2. Send that code to someone (chat, email…).
+3. They open the extension, click **+ New**, then **Paste a Share code**, paste it, check the Category and click **Import** (⌘S). The Prompt joins their Library with its title and content. It keeps its Category if they have one with the same name; otherwise it goes to **Uncategorized**, and they can pick another before importing.
 
-<img width="390" height="142" alt="Change Detection Interface" src="https://github.com/user-attachments/assets/bd3ea62f-93ae-404f-b498-178192e41842" />
+A Share code holds one Prompt. To move your whole Library, use a [Backup](Data-Management).
 
-*Screenshot: Edit form showing modified fields highlighted*
+## Delete a Prompt
 
-#### Metadata Display
-The edit form shows additional information:
-- **Created**: Original creation timestamp
-- **Last Modified**: Most recent modification time
+Open the Prompt in the editor and click **Delete prompt**, then confirm. **This cannot be undone**: export a Backup first if in doubt.
 
-#### Save Behavior
-- Changes are saved only when explicitly clicking "Save"
-- Auto-generated titles are updated if content changes significantly
-- Category changes take effect immediately after saving
-- Modification timestamp is updated on every save
+## Limits
 
-### Bulk Editing Operations
-
-#### Category Reassignment
-When editing categories:
-- Prompts automatically update when their category is renamed
-- Prompts move to "Uncategorized" when their category is deleted
-- Category color changes reflect immediately on all prompt cards
-
-## Organizing Prompts
-
-### Using Categories Effectively
-
-#### Default Organization
-- **Uncategorized**: Default category for new prompts
-- **Cannot be deleted**: Always available as a fallback
-- **Automatically assigned**: When selected category is deleted
-
-#### Custom Categories
-Create categories that match your workflow:
-
-**Professional Categories**:
-- 📧 Email Templates
-- 💼 Meeting Notes
-- 📊 Report Writing
-- 🔍 Code Reviews
-
-**Creative Categories**:
-- ✍️ Story Prompts
-- 🎨 Art Descriptions
-- 📝 Blog Ideas
-- 🎭 Character Development
-
-**Learning Categories**:
-- 📚 Study Questions
-- 🔬 Research Templates
-- 💡 Concept Explanations
-- 📖 Summary Frameworks
-
-### Search and Filtering Strategies
-
-#### Effective Search Techniques
-
-<img width="391" height="653" alt="Search Strategies" src="https://github.com/user-attachments/assets/5c938334-d900-48c9-9dc9-8f575b316354" />
-
-*Screenshot: Different search approaches and results*
-
-**Keyword Search**:
-- Search across titles, content, and category names
-- Use specific terms for precise results
-- Multiple keywords narrow down results
-
-**Partial Matching**:
-- Search works with partial words and phrases
-- Case-insensitive matching
-- Highlights matching terms in yellow
-
-**Category Filtering**:
-- Click category names to filter by specific categories
-- Combine with text search for precise filtering
-- Clear filters to return to full library view
-
-#### Search Best Practices
-1. **Use distinctive keywords**: Search for unique terms that appear in few prompts
-2. **Combine filters**: Use both text search and category filters together
-3. **Search by purpose**: Include action words like "review", "template", "checklist"
-4. **Tag with keywords**: Include searchable terms in your prompt content
-
-## Deleting Prompts
-
-### Safe Deletion Process
-
-#### Confirmation Dialog
-Every prompt deletion requires confirmation:
-
-<img width="400" height="800" alt="Delete Confirmation Dialog" src="https://github.com/user-attachments/assets/6cfb7dbc-e422-42ec-9dad-7f50d67ef068" />
-
-*Screenshot: Confirmation dialog with prompt preview*
-
-- Shows prompt title and content preview
-- **"Delete"** button to confirm removal
-- **"Cancel"** button to abort operation
-- Cannot be undone once confirmed
-
-#### Bulk Operations
-Currently, prompts must be deleted individually for safety:
-- No bulk delete functionality (prevents accidental data loss)
-- Each deletion requires separate confirmation
-- Consider exporting before major cleanup operations
-
-## Advanced Prompt Management
-
-### Content Guidelines
-
-#### Character Limits and Best Practices
-- **Title**: 100 characters maximum
-  - Keep concise and descriptive
-  - Use title case for consistency
-  - Avoid generic names like "Prompt 1"
-
-- **Content**: 10,000 characters maximum
-  - Sufficient for complex prompts and templates
-  - Include placeholders for customization (e.g., [TOPIC], [NAME])
-  - Use clear formatting with line breaks
-
-#### Prompt Quality Tips
-1. **Be Specific**: Clear, actionable prompts work better than vague ones
-2. **Include Context**: Provide background information when needed
-3. **Use Examples**: Show desired output format or style
-4. **Add Placeholders**: Use [BRACKETS] for customizable elements
-5. **Version Control**: Update prompts based on results and feedback
-
-### Performance Considerations
-
-#### Storage Management
-- **Monitor usage**: Check storage indicator in settings
-- **Regular cleanup**: Remove outdated or unused prompts
-- **Export backups**: Maintain external copies of important prompts
-
-<img width="352" height="95" alt="Storage Usage Display" src="https://github.com/user-attachments/assets/b1285966-d7ea-4db6-8c1e-a5703f35c622" />
-
-*Screenshot: Storage usage indicator and management options*
-
-#### Large Libraries
-For users with many prompts:
-- **Effective categorization** becomes more important
-- **Descriptive titles** help with quick identification
-- **Regular search** is faster than scrolling
-- **Export subsets** for different use cases or sharing
-
-### Data Integrity
-
-#### Automatic Safeguards
-- **Auto-save**: Changes saved immediately upon form submission
-- **Validation**: All input validated before storage
-- **Error recovery**: Graceful handling of storage issues
-- **Backup prompts**: Extension suggests exports when storage is high
-
-#### Manual Maintenance
-- **Regular exports**: Create backups of your prompt library
-- **Clean unused categories**: Remove empty or obsolete categories
-- **Review and update**: Keep prompts current and relevant
-- **Quality control**: Remove or improve low-performing prompts
-
-## Troubleshooting Common Issues
-
-### Prompt Creation Problems
-
-**"Cannot save prompt" Error**
-- Check that content field is not empty
-- Verify character limits are not exceeded
-- Ensure a valid category is selected
-- Try refreshing the extension if issues persist
-
-**Duplicate Warning Issues**
-- Review the suggested similar prompt
-- Modify your content to be more distinctive
-- Consider if the existing prompt can be edited instead
-- Override warning only if truly different prompts are needed
-
-### Editing Difficulties
-
-**Changes Not Saving**
-- Ensure you click "Save" button after making changes
-- Check for validation errors preventing save
-- Verify that actual changes were made to trigger save button
-- Refresh extension if interface appears frozen
-
-**Lost Changes**
-- Extension auto-saves on successful form submission
-- Closing without saving shows warning dialog
-- Browser crashes may cause loss of unsaved changes
-- Use frequent saves for long editing sessions
-
-### Organization Challenges
-
-**Too Many Uncategorized Prompts**
-- Create specific categories before adding prompts
-- Use bulk category reassignment through editing
-- Consider workflow-based category structure
-- Review and consolidate similar categories
-
-**Difficulty Finding Prompts**
-- Improve title consistency and descriptiveness
-- Use keyword-rich content for better search results
-- Create more specific categories
-- Consider tagging important prompts with keywords
+| What | Limit |
+|---|---|
+| Title | 100 characters |
+| Content | 20,000 characters |
+| Category name | 50 characters |
+| Prompts in the Library | 5,000 |
+| Space for all Prompts | about 8 MB (see [Data Management](Data-Management#storage)) |
 
 ---
 
-**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
+**Related**: [Category Management](Category-Management) · [Search and Filtering](Search-and-Filtering) · [Using Prompts on AI Platforms](Using-Prompts-Across-AI-Platforms)

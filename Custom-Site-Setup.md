@@ -1,213 +1,63 @@
 # Custom Site Setup
 
-Learn how to add My Prompt Manager support to any website with text inputs using the powerful custom site configuration system.
+Use My Prompt Manager on any website that is not a [built-in Platform](Using-Prompts-Across-AI-Platforms#supported-platforms): your company's internal AI tool, a self-hosted chat, another AI service…
 
-## Overview
+Custom sites live in **Settings → AI sites**, after the built-in Platforms. The last row, **Add a custom site**, starts the setup.
 
-The Custom Site Setup feature allows you to extend My Prompt Manager beyond the built-in platforms (Claude, ChatGPT, Perplexity) to work with any website that has text input fields.
+<p align="center"><img src="images/settings-ai-sites.png" width="432" alt="Settings, AI sites, with a custom site"></p>
 
-### What You Can Do
-- **Add Any Website**: Support for custom AI platforms, writing tools, or any site with text inputs
-- **Interactive Configuration**: Visual element picker for easy setup
-- **Flexible Positioning**: Multiple placement options and fine-tuning
-- **Security Safeguards**: Automatic protection against sensitive fields
-- **Test and Preview**: Real-time testing before saving
+There are two ways to add a site: set it up yourself, or import a configuration someone shared with you.
 
-### Common Use Cases
-- Custom AI platforms (local AI interfaces, company-specific tools)
-- Writing platforms (Notion, Google Docs, WordPress admin)
-- Development tools (GitHub, GitLab, code editors)
-- Communication platforms (Slack, Discord, forums)
-- Any website with text input areas
+## Option 1: Manual Configuration
 
-## Getting Started
+1. Open the website you want to add in a tab.
+2. Open the extension → **Settings** → **AI sites** → **Add a custom site** → **Manual Configuration**.
+3. Fill in the form:
+   - **Website URL** — filled in from your current tab when possible (for example `example.ai`).
+   - **Display Name** — optional, the name shown in your list.
+   - **Custom Positioning** — optional. Leave it empty and the extension finds the input field itself. Set it only if the icon lands in the wrong place (see below).
+4. Click **Add Site**. Chrome asks for permission to access that site: click **Allow**. Without it, the site cannot be added.
+5. Reload the site's tab. The extension's icon appears near the input field, and `//` works there too.
 
-### Accessing Custom Site Setup
+### Custom Positioning
 
-1. **Open Extension Settings**: Click the gear icon (⚙️) in the extension popup/side panel
-2. **Navigate to Site Integration**: Select the "Site Integration" section
-3. **Find Custom Sites Area**: Scroll to the custom sites management section
+If the automatic placement is not right, tell the extension where the icon goes:
 
-<img width="388" height="292" alt="Custom Site Access Path" src="https://github.com/user-attachments/assets/910e762c-6ae9-4522-b11e-bfbbf2412193" />
+1. Click **Pick Element**. Switch to the site's tab: elements light up as you move over them.
+2. Click the element the icon should sit next to (a toolbar, the input box…). Press **Esc** to cancel.
+3. Choose the **Placement** relative to that element: **Before element**, **After element**, **Inside at start** or **Inside at end**.
+4. Optionally nudge it with **Offset X** / **Offset Y** (in pixels), raise **Z-Index** if the icon is hidden behind something, and add a **Description** to remember your choice.
 
-*Screenshot: Navigation path to custom site setup*
+The extension remembers the element by several traits, not only one CSS selector, so the icon usually survives the site's updates.
 
-### Quick Setup from Current Tab
+**Safety**: the picker refuses sensitive fields (passwords, payment and card fields, one-time codes…) and warns on sensitive sites (banking, health, government). It only stores where the element is, never what is typed in it.
 
-The fastest way to add a site:
+## Option 2: Import Configuration
 
-1. **Navigate to Target Website**: Open the website where you want to add prompt support
-2. **Click "Add Current Site"**: Extension automatically detects the current tab
-3. **Auto-filled Information**: Site URL and name are populated automatically
-4. **One-Click Addition**: Basic configuration applied instantly
+Someone set up a site and shared its **configuration code** with you:
 
-<img width="393" height="514" alt="Quick Setup Process" src="https://github.com/user-attachments/assets/5253b190-65d9-4ba9-a938-dc150f3264b8" />
+1. **Settings** → **AI sites** → **Add a custom site** → **Import Configuration**.
+2. Paste the code and click **Preview Configuration**.
+3. Check the site name, address, positioning and any security notes.
+4. Click **Import**, and allow access to the site when Chrome asks. The site appears in **AI sites**, turned on.
 
-*Screenshot: Quick setup with auto-detection*
+Codes for a hostname that is already a built-in Platform are refused: that site already works.
 
-## Advanced Configuration with Element Picker
+## Manage your custom sites
 
-### Understanding the Element Picker
+Each custom site has a row in **AI sites**:
 
-The element picker is an interactive tool that helps you select exactly where the prompt button should appear on your target website.
+- the **switch** turns it on or off;
+- the **⋯** menu offers **Export configuration** (copies a code to share with teammates) and **Remove**.
 
-<img alt="Element Picker Interface" src="https://github.com/user-attachments/assets/4de02cec-e7cf-4322-b4a2-6ce558f4eb46" />
+## When the icon does not appear
 
-*Screenshot: Element picker in action with visual feedback*
-
-#### Key Features
-- **Visual Highlighting**: Elements highlight as you hover over them
-- **Security Validation**: Automatically blocks sensitive fields
-- **Selector Generation**: Creates stable CSS selectors automatically
-- **Real-time Preview**: See exactly where the button will appear
-
-### Using the Element Picker
-
-#### Step-by-Step Process
-
-1. **Activate Picker Mode**:
-   - Click "Pick Element" for your custom site
-   - Your cursor changes to crosshairs
-
-2. **Navigate and Select**:
-   - **Move your mouse** over elements on the target website
-   - **Purple highlighting** indicates allowed elements
-   - **Red highlighting** shows blocked elements (security protection)
-   - **Click to select** the desired element
-
-![Element Selection Process](../docs/screenshots/element-selection-process.gif)
-*GIF: Complete element selection workflow*
-
-3. **Review Selection**:
-   - **Element Information**: Shows tag name, ID, classes
-   - **Generated Selector**: CSS selector that will be used
-   - **Placement Options**: Choose button position relative to element
-
-#### Security Features
-
-The element picker includes comprehensive security safeguards:
-
-<img width="443" height="172" alt="Security Features Overview" src="https://github.com/user-attachments/assets/51eb54d2-c3fa-47a6-a32c-d5326729aa3e" />
-
-*Screenshot: Security warning for blocked element*
-
-**Blocked Elements**:
-- Password input fields (`input[type="password"]`)
-- Credit card and payment forms
-- Social Security Number fields
-- Banking and financial inputs
-- Email and phone verification codes
-- Any element with security-related attributes
-
-**Domain-Based Restrictions**:
-- Automatically detects banking and financial websites
-- Government and healthcare site restrictions
-- Corporate security policy compliance
-- Additional safeguards for sensitive domains
-
-**Visual Feedback**:
-- **Purple Border**: Safe to select
-- **Red Border**: Blocked for security
-- **Warning Popups**: Explain why elements are blocked
-
-### Positioning Configuration
-
-#### Placement Options
-
-Once you've selected an element, choose how the prompt button relates to it:
-
-<img width="333" height="403" alt="Placement Options" src="https://github.com/user-attachments/assets/2134355d-51bb-4d8d-9840-264bb94afdd4" />
-
-*Screenshot: Different placement positions illustrated*
-
-**Before Element**:
-- Button appears to the left of the selected element
-- Good for: Toolbar integrations, input prefixes
-- CSS: `insertBefore()` DOM operation
-
-**After Element**:
-- Button appears to the right of the selected element
-- Good for: Input suffixes, action button areas
-- Most common choice for text inputs
-
-**Inside at Start**:
-- Button appears at the beginning of the element's content
-- Good for: Contenteditable areas, rich text editors
-- CSS: First child insertion
-
-**Inside at End**:
-- Button appears at the end of the element's content
-- Good for: Append operations, content areas
-- CSS: Last child insertion
-
-#### Offset Fine-Tuning
-
-Adjust the exact positioning with pixel-perfect control:
-
-<img width="334" height="81" alt="Offset Configuration" src="https://github.com/user-attachments/assets/03d7cc5d-1298-4903-b78c-e81bcfc03a33" />
-
-*Screenshot: Offset adjustment controls*
-
-**X-Axis Offset** (-500 to +500 pixels):
-- **Negative values**: Move left
-- **Positive values**: Move right
-- **Common range**: -50 to +50 for fine adjustments
-
-**Y-Axis Offset** (-500 to +500 pixels):
-- **Negative values**: Move up
-- **Positive values**: Move down
-- **Common range**: -20 to +20 for vertical alignment
-
-**Z-Index Control** (1 to 2,147,483,647):
-- Controls layering priority
-- Higher values appear above other elements
-- Default: 1000 (usually sufficient)
-- Increase if button appears behind other elements
-
-#### Advanced Positioning Settings
-
-**CSS Selector Customization**:
-- **Auto-Generated**: Extension creates optimal selectors
-- **Manual Override**: Advanced users can edit selectors directly
-- **Validation**: Real-time validation of selector syntax
-- **Fallback Options**: Multiple selectors for reliability
-
-**Description Field**:
-- **Personal Notes**: Add reminders about configuration choices
-- **Troubleshooting Info**: Note any special requirements or quirks
-
-## Best Practices
-
-### Choosing Target Elements
-
-#### Good Element Selection
-* ✅ **Stable Elements**: Choose elements that don't change between page loads
-* ✅ **Parent Containers**: Select container elements rather than dynamic content
-* ✅ **Semantic Elements**: Use elements with clear purpose and structure
-* ✅ **Accessible Elements**: Choose elements that work with screen readers
-
-#### Elements to Avoid
-* ❌ **Dynamically Generated**: Elements created by JavaScript after page load
-* ❌ **Temporary Elements**: Pop-ups, modals, or temporarily visible content
-* ❌ **Deeply Nested**: Elements buried deep in complex DOM structures
-* ❌ **Frequently Updated**: Elements that change content or attributes often
-
-### Maintenance and Updates
-
-#### Handling Site Updates
-When target websites update their design:
-1. **Check Existing Configuration**: Test if current setup still works
-2. **Update Selectors**: Modify CSS selectors if needed
-3. **Retest Positioning**: Verify button placement is still optimal
-4. **Document Changes**: Note what changed for future reference
-
-#### Configuration Backup
-Before making major changes:
-1. **Export Settings**: Backup your custom site configurations
-2. **Document Current State**: Screenshot working configurations
-3. **Test Thoroughly**: Verify changes work as expected
-4. **Rollback Plan**: Keep previous configurations for quick restoration
+- Reload the site's tab after adding it.
+- Check that the site's switch is on.
+- Check that Chrome still allows the extension on that site: `chrome://extensions/` → My Prompt Manager → **Details** → **Site access**.
+- The site may have changed: remove it and add it again with **Pick Element**.
+- After building the extension from source, **Pick Element** may ask you to reload the extension in `chrome://extensions/`: do so, then try again.
 
 ---
 
-**Need help?** Check our [Troubleshooting Guide](Troubleshooting.md) or [FAQ](FAQ.md) for common questions.
+**Related**: [Using Prompts on AI Platforms](Using-Prompts-Across-AI-Platforms) · [Privacy & Security](Privacy-&-Security) · [Troubleshooting](Troubleshooting)
