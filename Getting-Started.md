@@ -37,9 +37,17 @@ At the bottom, the **tab bar** takes you to the four Sections: **Library**, **Ca
 
 Changed your mind? Click **Undo** in the confirmation shown above the field: what you had typed before comes back.
 
-| 1. Open the Prompt selector | 2. Fill in the Variables | 3. Inserted, with Undo |
-|---|---|---|
-| <img src="images/selector-light.png" alt="The Prompt selector open on an AI chat"> | <img src="images/selector-variables.png" alt="Filling a Variable"> | <img src="images/insertion-undo.png" alt="The Insertion confirmed, with Undo"> |
+**Open the Prompt selector** — with the **Prompts** button or `//`:
+
+<img src="images/selector-light.png" width="800" alt="The Prompt selector open on an AI chat">
+
+**Fill in the Variables**, then press Enter:
+
+<img src="images/selector-variables.png" width="640" alt="Filling a Variable">
+
+**The Prompt is in the field**, with Undo for a few seconds:
+
+<img src="images/insertion-undo.png" width="640" alt="The Insertion confirmed, with Undo">
 
 🎉 That's it. Every Prompt you insert is counted in [Analytics](Analytics) and listed under **Recent** in the Prompt selector.
 
