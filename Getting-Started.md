@@ -45,7 +45,7 @@ Changed your mind? Click **Undo** in the confirmation shown above the field: wha
 
 <img src="images/selector-variables.png" width="640" alt="Filling a Variable">
 
-**The Prompt is in the field**, with Undo for a few seconds:
+**The Prompt is in the field**, and Undo is offered right after:
 
 <img src="images/insertion-undo.png" width="640" alt="The Insertion confirmed, with Undo">
 
